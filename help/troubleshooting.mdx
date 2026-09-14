@@ -1,0 +1,122 @@
+---
+title: "Troubleshooting Your Botsmith AI Assistant & Errors"
+sidebarTitle: "Troubleshooting"
+description: "Resolve common Botsmith issues — from incorrect AI answers and a missing widget to slow training, misunderstood questions, and channel failures."
+---
+
+Most issues with Botsmith have straightforward fixes. Work through the relevant section below to diagnose and resolve the problem. If you complete all the steps for an issue and it persists, contact the support team directly via the in-app chat or at [support@botsmith.pro](mailto:support@botsmith.pro).
+
+## Agent Giving Incorrect or Outdated Answers
+
+Your AI assistant's answers are only as current as the content in your knowledge base. If students are receiving wrong or stale information, the most common cause is that the underlying document hasn't been updated since a policy or process changed.
+
+<Steps>
+  <Step title="Identify the incorrect answer">
+    Find the specific conversation in **Analytics → Conversations**. Read the transcript to confirm exactly what the AI said and what the correct answer should be.
+  </Step>
+  <Step title="Locate the source document">
+    Go to **Settings → Knowledge Base** and identify which document contains the outdated information. If you're unsure, use the source search to find documents mentioning the relevant topic.
+  </Step>
+  <Step title="Update and re-upload the document">
+    Edit the source document to reflect the correct, current information. Then click the source name in Botsmith and select **Re-upload** to replace the old version. Training will begin automatically.
+  </Step>
+  <Step title="Verify after training completes">
+    Once the training status returns to **Active**, test the question in the live widget or the preview panel. Confirm the assistant now provides the correct answer.
+  </Step>
+</Steps>
+
+<Tip>
+  If the answer is incorrect but the document is current, try rephrasing the information in your document to be more direct and specific. The AI matches answers to questions by semantic similarity — short, clear, question-and-answer style content typically trains better than dense prose paragraphs.
+</Tip>
+
+## Widget Not Appearing on Your Website
+
+If the Botsmith chat widget is not showing up on your institution's website or student portal, work through the following checks.
+
+<Steps>
+  <Step title="Verify the embed script is installed">
+    Confirm that the Botsmith embed script is present in the `<head>` or just before the closing `</body>` tag of every page where you want the widget to appear. Copy the script fresh from **Settings → Widget → Embed Code** to ensure you have the correct version.
+  </Step>
+  <Step title="Check for content security policy (CSP) restrictions">
+    Many university websites use a Content Security Policy that blocks third-party scripts. Ask your web team to add `botsmith.pro` to the list of allowed script and frame sources. This is the most common cause of a missing widget in institutional environments.
+  </Step>
+  <Step title="Disable browser extensions for testing">
+    Ad blockers and privacy extensions (uBlock Origin, Privacy Badger, etc.) can suppress chat widgets. Test the page in a private browser window with all extensions disabled to rule this out as the cause.
+  </Step>
+  <Step title="Check that the agent is published">
+    Go to **Settings → Agent** and confirm the agent's status is set to **Published**. An agent in **Draft** mode will not display the widget to visitors.
+  </Step>
+</Steps>
+
+<Warning>
+  If your institution's website uses a tag management system (such as Google Tag Manager), ensure the Botsmith script tag is firing on all target pages and that it is not blocked by any tag-firing rules or consent management configuration.
+</Warning>
+
+## AI Not Understanding Certain Questions
+
+If your assistant consistently misunderstands questions about a specific topic, the knowledge base likely doesn't contain enough relevant content on that subject, or the existing content doesn't match the way students phrase their questions.
+
+<Steps>
+  <Step title="Review the failing conversations">
+    Filter **Conversation Logs** by the "Escalated" status and search for the topic keyword. Read through those transcripts to see exactly how students are phrasing the question.
+  </Step>
+  <Step title="Add more content on the topic">
+    Create or expand a document that directly addresses the topic. Write it in plain language that mirrors how a student would ask the question — avoid jargon unless your students use it naturally.
+  </Step>
+  <Step title="Add alternative phrasings as FAQs">
+    At the bottom of the relevant document, add an explicit FAQ section with several variations of the question followed by the same answer. For example, "How do I apply?" and "What's the application process?" and "Where do I submit my application?" should all appear as distinct entries pointing to the same answer.
+  </Step>
+  <Step title="Re-train and test">
+    Save the updated document, re-upload it to Botsmith, and wait for training to complete. Then test with each phrasing you identified in step one.
+  </Step>
+</Steps>
+
+<Note>
+  It's normal for newly deployed assistants to have a higher rate of misunderstood questions. Expect the first two to four weeks of live deployment to be an active improvement period as you collect real student queries and refine your knowledge base accordingly.
+</Note>
+
+## Training Taking Too Long or Failing
+
+If a training run is taking significantly longer than expected, or if a source shows an **Error** status after upload, one of the following is usually the cause.
+
+<AccordionGroup>
+  <Accordion title="File exceeds the size limit">
+    Individual files must be under **25 MB**. If your document is larger, split it into logical sections (e.g., by chapter or topic) and upload each section as a separate source. Smaller, well-scoped documents also tend to produce better answer quality.
+  </Accordion>
+  <Accordion title="Unsupported file format">
+    Botsmith supports PDF, DOCX, TXT, and web URLs. Files in other formats (XLSX, PPTX, scanned image PDFs) will fail to train. Convert the content to a supported format before re-uploading. For scanned PDFs, run the file through an OCR tool to extract readable text first.
+  </Accordion>
+  <Accordion title="Corrupted or password-protected file">
+    Password-protected PDFs and corrupted documents cannot be read by Botsmith's training engine. Remove password protection from the file before uploading, or save a clean copy and re-upload.
+  </Accordion>
+  <Accordion title="URL is behind a login or paywall">
+    Botsmith can only crawl publicly accessible web pages. If the URL requires authentication, export the content to a PDF or text file and upload that instead.
+  </Accordion>
+</AccordionGroup>
+
+<Tip>
+  After resolving the underlying issue, click the source name in **Settings → Knowledge Base** and select **Retry Training** to restart the process without re-uploading the file.
+</Tip>
+
+## Channel Integration Not Connecting
+
+If you're connecting Botsmith to an external platform — such as a student portal, CRM, or messaging channel — and the integration is failing to authorize or sync, follow these steps.
+
+<Steps>
+  <Step title="Re-check authorization credentials">
+    Return to the integration setup screen and verify that the API key, OAuth token, or credentials you entered are correct and haven't expired. Many integration issues come down to a copy-paste error or a key that was rotated after initial setup.
+  </Step>
+  <Step title="Confirm required permissions">
+    The account or service principal you used to authorize the integration must have the permissions required by Botsmith. Review the integration's documentation page for the specific permission scopes needed, and confirm your account has them.
+  </Step>
+  <Step title="Reconnect the integration">
+    Disconnect the integration entirely from **Settings → Integrations**, then go through the authorization flow again from scratch. This clears any stale tokens and forces a fresh credential exchange.
+  </Step>
+  <Step title="Check for platform-side restrictions">
+    Some student information systems and CRMs require IP allowlisting for third-party integrations. Contact your Botsmith account manager or support team for the list of Botsmith IP addresses to add to your allowlist.
+  </Step>
+</Steps>
+
+<Info>
+  Integration logs are available under **Settings → Integrations → [Integration Name] → Logs**. These logs show the exact error message returned by the connected platform, which is often the fastest way to diagnose the root cause.
+</Info>

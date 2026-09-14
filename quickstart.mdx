@@ -1,0 +1,172 @@
+---
+title: "Quickstart: Build and Deploy Your First AI Assistant"
+sidebarTitle: "Quickstart"
+description: "Build and deploy your institution's first AI assistant step by step — from connecting your data to going live on your website or preferred channel."
+---
+
+This guide walks you through creating and deploying your first Botsmith AI assistant from scratch. By the end, you'll have a fully trained, branded assistant live and ready to support your students. Most institutions complete this process in under 30 minutes.
+
+<Info>
+  Before you begin, make sure you have a Botsmith account. If you haven't signed up yet, visit [botsmith.pro](https://botsmith.pro) and create your account — it only takes a few minutes. See the [Account Setup guide](/account-setup) for a full walkthrough.
+</Info>
+
+## What you'll need
+
+- A Botsmith account with an active plan
+- At least one content source: a PDF, DOCX, or TXT file, or a website URL you want your assistant to learn from
+- Your institution's logo (PNG or SVG, recommended 200×200 px or larger)
+- Your brand's primary color hex code (e.g., `#1A3A6B`)
+
+---
+
+## Step-by-step: Create and deploy your first agent
+
+<Steps>
+  <Step title="Create a new agent">
+    Log in to your Botsmith dashboard at [app.botsmith.pro](https://app.botsmith.pro). From the **Agents** section in the left sidebar, click **Create New Agent**.
+
+    Give your agent a clear internal name — for example, `Admissions Assistant` or `Student Helpdesk Bot` — so you can identify it easily as your library grows. This name is only visible to your team, not to students.
+
+    Select the **department** that best describes your agent's primary purpose:
+    - **Admissions Support** — for prospective student queries
+    - **Student Helpdesk** — for enrolled student support
+    - **Campus Information** — for general campus guidance
+    - **Education Assistant** — for academic and course support
+
+    Click **Create Agent** to proceed.
+  </Step>
+  <Step title="Connect your data sources">
+    On the **Knowledge Base** tab, add the content your assistant will use to answer questions. You can mix and match source types:
+
+    **Upload files**
+    Click **Upload Files** and select one or more documents in PDF, DOCX, or TXT format. Botsmith accepts files up to 50 MB each. Good candidates include:
+    - Admissions handbooks and FAQs
+    - Course catalogs and program brochures
+    - Campus maps and facility guides
+    - Student policy documents and handbooks
+
+    **Add website URLs**
+    Click **Add URL** and paste the address of any publicly accessible page you want Botsmith to index — your admissions pages, department sites, or student portal help sections, for example. To index an entire section of your site, enable the **Crawl subpages** toggle and set a crawl depth.
+
+    <Tip>
+      Start with your most frequently referenced documents — the ones your support staff consult most often when answering student questions. You can always add more sources later and retrain your agent.
+    </Tip>
+
+    Once you've added your sources, click **Save Sources**.
+  </Step>
+  <Step title="Train your AI">
+    With your data sources in place, click **Train Agent**. Botsmith processes your content using RAG (Retrieval-Augmented Generation) technology, chunking and indexing every document and URL so your assistant can retrieve precise, relevant answers at query time.
+
+    Training progress appears in real time. Most knowledge bases — including multi-hundred-page PDFs and several crawled URLs — complete training within **2–5 minutes**.
+
+    When training finishes, you'll see a green **Training Complete** status and a summary of how many content chunks were indexed. You can now test your assistant before customizing its appearance.
+
+    <Note>
+      If any file fails to process, Botsmith flags it with an error message. Common causes include password-protected PDFs or URLs behind a login wall. Remove or replace the flagged source, then retrain.
+    </Note>
+  </Step>
+  <Step title="Test your assistant">
+    Before going live, use the built-in **Preview** panel on the right side of the editor to ask your assistant the kinds of questions your students actually send.
+
+    Try a mix of:
+    - Questions you know are answered in your uploaded content
+    - Edge-case or off-topic questions, to see how your assistant handles them gracefully
+    - Questions phrased the way a student would ask them, not the way they appear in your documents
+
+    If you notice gaps or inaccuracies, go back to the **Knowledge Base** tab and add more content, then retrain. You can iterate as many times as you need before publishing.
+
+    <Tip>
+      Ask a colleague from your support team to run through 10–15 real student queries in the preview. Their feedback at this stage is far more valuable than fixing issues after students encounter them.
+    </Tip>
+  </Step>
+  <Step title="Customize your brand">
+    Switch to the **Appearance** tab to make your assistant look and feel like a natural extension of your institution's brand.
+
+    **Basic settings**
+    - **Assistant name** — The name students see in the chat widget (e.g., "Aria from State University")
+    - **Welcome message** — The first message your assistant sends when a student opens the chat
+    - **Avatar** — Upload your institution's logo or a custom avatar image
+
+    **Colors and style**
+    - **Primary color** — Sets the header, buttons, and key UI elements to your brand color
+    - **Widget position** — Choose bottom-right or bottom-left for website embeds
+    - **Chat bubble style** — Select rounded or square corners to match your site's design language
+
+    **Personality**
+    Open the **Personality** tab to define your assistant's tone. Use the prompt field to describe how it should communicate — for example:
+
+    > "You are a friendly and helpful admissions advisor for Westbrook University. Always use a warm, encouraging tone. Keep responses concise and direct students to relevant links when available."
+
+    Click **Save Appearance** when you're happy with the result. The preview panel updates in real time as you make changes.
+  </Step>
+  <Step title="Deploy your assistant">
+    When your assistant is trained, tested, and branded, go to the **Deploy** tab to publish it to your chosen channels.
+
+    **Website embed**
+    Copy the JavaScript snippet and paste it before the closing `</body>` tag on any page where you want the chat widget to appear. The widget loads asynchronously and won't affect your page speed.
+
+    ```html
+    <!-- Botsmith Widget -->
+    <script>
+      window.botsmithConfig = { agentId: "YOUR_AGENT_ID" };
+    </script>
+    <script src="https://cdn.botsmith.pro/widget.js" async></script>
+    ```
+
+    **Public chat link**
+    Toggle on **Public Link** to generate a standalone URL like `https://chat.botsmith.pro/your-institution/admissions`. Share this link in emails, your student portal, social media bios, or anywhere students look for help.
+
+    **Slack**
+    Click **Connect Slack**, authorize the Botsmith app in your workspace, and select the channel where your assistant should listen and respond.
+
+    **WhatsApp**
+    Click **Connect WhatsApp** and follow the guided setup to link your institution's WhatsApp Business number to your Botsmith agent.
+
+    <Note>
+      You can deploy to multiple channels simultaneously. Each channel uses the same trained knowledge base, so any updates you make are reflected everywhere automatically.
+    </Note>
+
+    Click **Publish** to make your assistant live. Your students can now interact with it immediately.
+  </Step>
+</Steps>
+
+---
+
+## After you go live
+
+Deploying your assistant is just the beginning. Here's what to do in the first week:
+
+<CardGroup cols={2}>
+  <Card
+    title="Monitor Analytics"
+    icon="chart-line"
+    href="/analytics/overview"
+  >
+    Review conversation volume, top questions, and satisfaction scores in your dashboard to understand how students are using your assistant.
+  </Card>
+  <Card
+    title="Expand Your Knowledge Base"
+    icon="database"
+    href="/agents/connect-data"
+  >
+    Add new documents and URLs as your institution's content evolves — then retrain to keep answers current.
+  </Card>
+  <Card
+    title="Set Up AI Actions"
+    icon="wand-magic-sparkles"
+    href="/management/settings"
+  >
+    Automate tasks like tour bookings and form submissions so your assistant can do more than just answer questions.
+  </Card>
+  <Card
+    title="Invite Your Team"
+    icon="users"
+    href="/account-setup"
+  >
+    Add colleagues to your Botsmith workspace so they can collaborate on agent training and review conversations.
+  </Card>
+</CardGroup>
+
+<Tip>
+  Check your analytics dashboard after the first 48–72 hours of live traffic. The questions students actually ask — versus the ones you anticipated — will reveal the most impactful additions to your knowledge base.
+</Tip>

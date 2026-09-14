@@ -1,0 +1,140 @@
+---
+title: "Deploy Your AI Assistant Across Multiple Channels Now"
+sidebarTitle: "Channels"
+description: "Connect your Botsmith agent to Slack, WhatsApp, and more. Reach students on the platforms they already use — all from one agent configuration."
+---
+
+Once you've built your Botsmith agent, you're not limited to your university website. Botsmith lets you deploy the same agent across multiple communication channels simultaneously — including Slack workspaces, WhatsApp Business, and other integrations — so students and staff can get answers wherever they are.
+
+All channels share the same underlying agent and knowledge base, so you only need to maintain one set of content.
+
+---
+
+## Available Channels
+
+<CardGroup cols={2}>
+  <Card title="Slack" icon="slack" href="/deployment/channels#connect-slack">
+    Deploy your agent as a Slack app in your university's workspace. Ideal for staff helpdesk, IT support, or internal FAQs.
+  </Card>
+  <Card title="WhatsApp Business" icon="whatsapp" href="/deployment/channels#connect-whatsapp-business">
+    Connect via WhatsApp Business API to reach students on their phones. Great for admissions updates and enrolment reminders.
+  </Card>
+  <Card title="Website Widget" icon="globe" href="/deployment/website-embed">
+    Embed the chat bubble directly on your university website. See [Website Embed](/deployment/website-embed) for setup instructions.
+  </Card>
+  <Card title="Public Link" icon="link" href="/deployment/public-link">
+    Share a standalone chat URL — no embed needed. See [Public Link](/deployment/public-link) for setup instructions.
+  </Card>
+</CardGroup>
+
+---
+
+## Connect Slack
+
+Adding your Botsmith agent to Slack lets staff and students send it direct messages or mention it in channels. You can scope its access to specific channels to keep things organised.
+
+<Steps>
+  <Step title="Open Channel Settings">
+    In your Botsmith dashboard, select your agent and navigate to **Settings → Channels**. Click **Connect** next to **Slack**.
+  </Step>
+
+  <Step title="Authorise the Slack App">
+    You'll be redirected to Slack's OAuth authorisation page. Select the workspace where you want to install the bot, then click **Allow**.
+
+    <Note>
+      You must be a Slack **Workspace Admin** (or have an admin approve the installation) to add third-party apps to your workspace.
+    </Note>
+  </Step>
+
+  <Step title="Configure Channel Access">
+    Back in Botsmith, choose how the agent can be accessed:
+
+    - **Direct Messages only** — Students and staff can message the bot privately.
+    - **Specific channels** — Invite the bot to selected channels (e.g. `#admissions-help`, `#it-support`).
+    - **All channels** — The bot responds whenever it is @mentioned anywhere in the workspace.
+
+    <Tip>
+      For most universities, **Direct Messages + specific channels** strikes the best balance between accessibility and noise control.
+    </Tip>
+  </Step>
+
+  <Step title="Test the Integration">
+    Open Slack and send a direct message to your new bot. It should respond using your agent's configured knowledge base. Try a question from your FAQ to confirm everything is working.
+  </Step>
+</Steps>
+
+---
+
+## Connect WhatsApp Business
+
+WhatsApp is one of the most widely used messaging apps among students. Connecting Botsmith to your WhatsApp Business account lets you handle high volumes of inbound queries automatically — enrolment questions, deadline reminders, campus directions, and more.
+
+<Warning>
+  WhatsApp Business API access requires a verified **Meta Business Account** and an approved **WhatsApp Business API** phone number. If you don't have these yet, start the verification process with Meta before proceeding — approval can take several business days.
+</Warning>
+
+<Steps>
+  <Step title="Open Channel Settings">
+    In your Botsmith dashboard, navigate to **Settings → Channels** and click **Connect** next to **WhatsApp Business**.
+  </Step>
+
+  <Step title="Enter Your WhatsApp Business Credentials">
+    Provide the following details from your Meta Business Manager:
+
+    | Field | Where to find it |
+    |---|---|
+    | **Phone Number ID** | Meta Business Manager → WhatsApp → Phone Numbers |
+    | **WhatsApp Business Account ID** | Meta Business Manager → Business Settings → Accounts |
+    | **Permanent Access Token** | Meta for Developers → Your App → Access Tokens |
+  </Step>
+
+  <Step title="Configure the Webhook">
+    Botsmith will generate a **Webhook URL** and a **Verify Token** for you. Add these to your Meta app configuration:
+
+    1. Open [Meta for Developers](https://developers.facebook.com) and select your app.
+    2. Go to **WhatsApp → Configuration → Webhook**.
+    3. Paste the **Webhook URL** and **Verify Token** from Botsmith.
+    4. Subscribe to the **messages** webhook field.
+    5. Click **Verify and Save**.
+
+    <CodeGroup>
+      ```text Webhook URL (example)
+      https://hooks.botsmith.pro/whatsapp/YOUR_AGENT_ID
+      ```
+
+      ```text Verify Token (example)
+      bsverify_a1b2c3d4e5f6
+      ```
+    </CodeGroup>
+  </Step>
+
+  <Step title="Send a Test Message">
+    Send a WhatsApp message to your Business number. Your Botsmith agent should reply within a few seconds. If it doesn't, double-check that your webhook subscription is active in Meta for Developers.
+  </Step>
+</Steps>
+
+---
+
+## Managing Multiple Channels
+
+All active channel connections for an agent are visible under **Settings → Channels**. From there you can:
+
+- **Pause** a channel without disconnecting it (the agent stops responding but the integration stays configured).
+- **Disconnect** a channel to fully remove the integration.
+- **View logs** for each channel to troubleshoot issues or review conversation volume.
+
+<Info>
+  Each channel inherits your agent's full knowledge base and behaviour settings. If you update your agent's content or persona, the changes apply across all connected channels automatically — there's no need to reconfigure individual integrations.
+</Info>
+
+---
+
+## Coming Soon
+
+Botsmith is actively expanding its channel library. Integrations currently in development include:
+
+- **Microsoft Teams** — For institutions using Microsoft 365
+- **SMS / Text messaging** — Direct SMS support via Twilio
+- **Email** — Respond to inbound student emails automatically
+
+To register your interest in an upcoming channel, contact [support@botsmith.pro](mailto:support@botsmith.pro) or upvote it on the [Botsmith roadmap](https://roadmap.botsmith.pro).

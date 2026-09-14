@@ -1,0 +1,129 @@
+---
+title: "Connect Data Sources to Build Your Botsmith Knowledge Base"
+sidebarTitle: "Connect Data"
+description: "Upload PDFs, DOCX files, and plain text, crawl website URLs, or paste content directly to build your agent's knowledge base in Botsmith."
+---
+
+Your agent is only as good as the content you give it. Botsmith makes it straightforward to bring in documents, web pages, and raw text from across your institution — no technical setup required. Once connected, each source becomes part of your agent's knowledge base and is immediately available for training.
+
+## Supported Data Source Types
+
+<CardGroup cols={3}>
+  <Card title="File Upload" icon="file-arrow-up" href="/agents/connect-data#upload-files">
+    Upload PDF, DOCX, or TXT files directly from your computer. Ideal for handbooks, policy documents, course catalogs, and FAQs.
+  </Card>
+  <Card title="Website URL" icon="globe" href="/agents/connect-data#add-a-website-url">
+    Provide one or more URLs and Botsmith will crawl and index the content. Great for public-facing web pages, department sites, and knowledge portals.
+  </Card>
+  <Card title="Paste Text" icon="clipboard" href="/agents/connect-data#paste-text-directly">
+    Type or paste any plain text directly into Botsmith. Perfect for quick updates, internal notes, or content that doesn't live in a file or on a website.
+  </Card>
+</CardGroup>
+
+## Adding Data Sources
+
+Navigate to your agent in the Botsmith dashboard, then open the **Knowledge Base** tab. From there, choose the method that matches where your content lives.
+
+### Upload Files
+
+<Steps>
+  <Step title="Open the Upload panel">
+    In the Knowledge Base tab, click **Add Source** and select **File Upload**.
+  </Step>
+  <Step title="Choose your files">
+    Click **Browse Files** or drag and drop documents into the upload area. You can select multiple files at once.
+
+    <Info>
+      Supported formats: **PDF**, **DOCX**, and **TXT**. Each file can be up to 50 MB. If you have larger documents, consider splitting them by chapter or section for best results.
+    </Info>
+  </Step>
+  <Step title="Confirm the upload">
+    Botsmith displays a progress bar as each file uploads. Once complete, the file appears in your sources list with a **Pending** status, indicating it is ready to be processed during your next training run.
+  </Step>
+</Steps>
+
+<Tip>
+  Use descriptive file names (e.g., `admissions-faq-2025.pdf` rather than `doc1.pdf`). Botsmith surfaces file names in the dashboard, so clear naming makes your knowledge base easier to manage as it grows.
+</Tip>
+
+### Add a Website URL
+
+<Steps>
+  <Step title="Open the URL panel">
+    In the Knowledge Base tab, click **Add Source** and select **Website URL**.
+  </Step>
+  <Step title="Enter the URL">
+    Type or paste the full URL of the page you want to index — for example, `https://admissions.youruni.edu/requirements`. Press **Add URL**.
+  </Step>
+  <Step title="Choose crawl depth (optional)">
+    Botsmith can follow links from your starting URL to index additional pages on the same domain. Use the **Crawl Depth** setting to control how many levels deep it goes:
+
+    | Depth | What gets indexed |
+    |-------|-------------------|
+    | 0 | Only the URL you entered |
+    | 1 | The URL plus all pages it links to (same domain) |
+    | 2 | Two levels of links from the starting URL |
+
+    <Warning>
+      Deep crawls on large sites can index hundreds of pages. Start with depth **0** or **1** to review the results before going deeper, and make sure you only crawl pages that are relevant to your agent's purpose.
+    </Warning>
+  </Step>
+  <Step title="Save the source">
+    Click **Save**. The URL appears in your sources list and is marked **Pending** until your next training run.
+  </Step>
+</Steps>
+
+### Paste Text Directly
+
+<Steps>
+  <Step title="Open the Text panel">
+    In the Knowledge Base tab, click **Add Source** and select **Paste Text**.
+  </Step>
+  <Step title="Give the source a name">
+    Enter a short, descriptive label — for example, *Spring 2025 Registration Dates* or *Campus Parking Policy Update*. This name appears in your sources list for easy identification.
+  </Step>
+  <Step title="Paste or type your content">
+    Paste the text into the content field. There is no minimum or maximum length, but aim to include complete, coherent information rather than fragmented notes — the AI retrieves context in chunks, so well-structured paragraphs yield better answers.
+  </Step>
+  <Step title="Save the source">
+    Click **Save**. The text source is added to your knowledge base with a **Pending** status.
+  </Step>
+</Steps>
+
+## Managing Your Sources
+
+All connected sources appear in a table on the Knowledge Base tab. From here you can:
+
+- **View status** — see whether a source is Pending, Trained, or has an error.
+- **Edit text sources** — click any pasted-text source to update the content.
+- **Re-crawl URLs** — refresh a URL source to pick up changes published to the page since the last training run.
+- **Remove a source** — delete any source you no longer need. Removing a source and retraining the agent will remove that content from future responses.
+
+<Note>
+  Editing or removing a source does not immediately change your agent's behavior. You must run a new training cycle for updates to take effect. See [Train Your AI](/agents/train-ai) for details.
+</Note>
+
+## Content Quality Tips
+
+The quality of your agent's answers depends directly on the quality of the content you provide. Keep the following guidelines in mind:
+
+<Tabs>
+  <Tab title="Be Specific">
+    Include the exact information students are likely to ask about — application deadlines, tuition figures, office hours, contact details. Vague or marketing-heavy copy produces less useful answers.
+  </Tab>
+  <Tab title="Keep Content Current">
+    Outdated information leads to incorrect answers. Schedule a regular review (each semester, for example) to update files, re-crawl URLs, and refresh pasted text.
+  </Tab>
+  <Tab title="Avoid Duplication">
+    If the same information appears in multiple sources, Botsmith may retrieve duplicate passages. Consolidate overlapping content or remove redundant sources to keep responses clean.
+  </Tab>
+  <Tab title="Structure Matters">
+    Well-structured documents — with headings, bullet points, and clear sections — help Botsmith chunk and retrieve content more accurately than walls of unformatted text.
+  </Tab>
+</Tabs>
+
+## Next Steps
+
+Once your data sources are connected, train the agent to process and index all pending content:
+
+- [Train Your AI](/agents/train-ai) — run training, monitor progress, and update your knowledge base

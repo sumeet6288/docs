@@ -1,0 +1,115 @@
+---
+title: "Botsmith FAQ: Common Questions About Your AI Assistant"
+sidebarTitle: "FAQ"
+description: "Find quick answers to the most common questions about Botsmith — from setup and file formats to security, multilingual support, and human handoff."
+---
+
+These are the questions university administrators ask most often when getting started with Botsmith or expanding their deployment. If you don't find what you're looking for here, reach out to the support team via the in-app chat or at [support@botsmith.pro](mailto:support@botsmith.pro).
+
+<AccordionGroup>
+  <Accordion title="How long does training take after I upload content?">
+    Training time depends on the size and number of documents in your knowledge base. As a general guide:
+
+    - **Small knowledge bases** (up to 10 documents, under 5 MB total): typically **2–5 minutes**
+    - **Medium knowledge bases** (10–50 documents): typically **5–15 minutes**
+    - **Large knowledge bases** (50+ documents or large PDFs): up to **30 minutes**
+
+    While training is in progress, your assistant continues to answer questions using the previous version of its knowledge base, so there is no downtime for students. You can monitor training status in **Settings → Knowledge Base**, where each source displays a status badge: **Active**, **Training**, or **Error**.
+
+    Once training completes, new and updated content becomes available to your assistant automatically — no manual steps required.
+  </Accordion>
+
+  <Accordion title="What file formats does Botsmith support?">
+    Botsmith supports the following formats for knowledge base uploads:
+
+    - **PDF** (.pdf) — the most common format for policy documents, handbooks, and prospectuses
+    - **Word documents** (.docx) — for editable content like FAQs and procedures
+    - **Plain text** (.txt) — for simple lists, scripts, or raw content
+    - **Web pages** — paste any public URL and Botsmith will crawl and index the page content
+
+    For best results, ensure your documents are text-based (not scanned images). Scanned PDFs without embedded text are not supported. If you need to upload scanned documents, run them through an OCR tool first to extract the text before uploading.
+
+    <Note>
+      Individual file uploads are capped at **25 MB**. If you have a very large document, consider splitting it into logical sections before uploading — this also tends to improve the quality and relevance of answers.
+    </Note>
+  </Accordion>
+
+  <Accordion title="How many AI agents can I create?">
+    The number of agents you can create depends on your Botsmith plan:
+
+    - **Starter:** 1 agent
+    - **Professional:** Up to 5 agents
+    - **Enterprise:** Unlimited agents
+
+    Each agent has its own independent knowledge base, settings, and widget configuration. This allows you to deploy purpose-built assistants for different departments — for example, a dedicated Admissions assistant, a separate Financial Aid assistant, and an IT Helpdesk bot — all from the same Botsmith account.
+
+    To see your current plan and upgrade if needed, go to **Settings → Billing**.
+  </Accordion>
+
+  <Accordion title="Can I use Botsmith in multiple languages?">
+    Yes. Botsmith supports multilingual deployments in two ways:
+
+    **Automatic language detection:** When enabled, the assistant detects the language of the student's first message and responds in that language — even if your knowledge base is written in English. This works well for common languages and straightforward questions.
+
+    **Dedicated multilingual knowledge base:** For the most accurate multilingual support, upload your knowledge base content in each language you want to support. This gives the assistant direct access to authoritative, localized answers.
+
+    To configure language settings, go to **Settings → Agent** and adjust the **Language** options. You can set a default language and toggle automatic detection on or off.
+
+    <Tip>
+      If your institution serves a significant population of students who speak a language other than English, uploading key documents (such as admission requirements and fee schedules) in that language will noticeably improve response quality.
+    </Tip>
+  </Accordion>
+
+  <Accordion title="How do I update my knowledge base?">
+    You can update your knowledge base at any time from **Settings → Knowledge Base**. Here's how:
+
+    1. **To add new content:** Click **Add Source**, choose your format (file upload or URL), and upload or paste your content. Training begins automatically.
+    2. **To update existing content:** Click the name of the source you want to update, then select **Re-upload** (for files) or **Re-crawl** (for URLs). Botsmith will train on the new content and replace the old version once training completes.
+    3. **To remove outdated content:** Click the source name and select **Delete**. The assistant will stop referencing that content after the next training run.
+
+    There's no limit to how often you can update your knowledge base. We recommend reviewing your content at the start of each semester and after any major policy or process changes.
+  </Accordion>
+
+  <Accordion title="Is my data secure?">
+    Yes. Botsmith is built with data security and privacy as foundational requirements, not afterthoughts. Key protections include:
+
+    - **Encryption in transit:** All data exchanged between students, your website, and Botsmith servers is encrypted using TLS 1.2 or higher.
+    - **Encryption at rest:** Your knowledge base content and conversation logs are encrypted at rest in our cloud infrastructure.
+    - **Access controls:** Only authenticated users with the appropriate role in your Botsmith workspace can access your data. Students interacting with the widget cannot access your knowledge base directly.
+    - **Data residency:** Botsmith stores data in compliance with applicable data protection regulations. Contact [support@botsmith.pro](mailto:support@botsmith.pro) for specific data residency information relevant to your institution's jurisdiction.
+    - **FERPA considerations:** Conversation data that may contain student information is handled in a manner consistent with FERPA guidance. Review the [Botsmith Privacy Policy](https://botsmith.pro/privacy) for full details.
+
+    <Note>
+      If your institution has specific data processing agreement (DPA) requirements, contact the Botsmith team to arrange a formal DPA before going live.
+    </Note>
+  </Accordion>
+
+  <Accordion title="What happens when the AI doesn't know an answer?">
+    When your assistant doesn't have a confident answer based on its knowledge base, it responds with a transparent fallback message — something like: *"I'm not sure about that one. Let me connect you with someone who can help."* It never fabricates information.
+
+    At that point, depending on how you've configured your agent, the assistant can:
+
+    - **Display contact information** (email, phone, or office location) so the student knows where to go next.
+    - **Escalate to a human agent** if you have live chat handoff enabled and a team member is available.
+    - **Log the unanswered question** to your Knowledge Gap report, so you can add that information to your knowledge base.
+
+    You can customize the fallback message in **Settings → Agent → Fallback Message**. Keep it helpful and specific — telling students exactly who to contact is far better than a generic "I don't know."
+  </Accordion>
+
+  <Accordion title="Can I transfer a chat to a human agent?">
+    Yes. Botsmith supports human handoff so that complex or sensitive conversations can be passed to a staff member seamlessly.
+
+    **How it works:**
+
+    1. The AI assistant identifies that it cannot confidently resolve the student's query (or the student requests a human).
+    2. The assistant notifies the student that it's connecting them with a team member.
+    3. A notification is sent to available staff via email or your connected support platform.
+    4. The full conversation history is visible to the staff member who takes over, so the student doesn't need to repeat themselves.
+
+    To enable human handoff, go to **Settings → Agent → Escalation** and configure your escalation method and contact routing.
+
+    <Info>
+      Human handoff works best when combined with defined availability hours. Outside of those hours, you can configure the assistant to collect the student's contact details and promise a follow-up, rather than attempting a live transfer.
+    </Info>
+  </Accordion>
+</AccordionGroup>

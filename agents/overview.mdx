@@ -1,0 +1,99 @@
+---
+title: "Botsmith AI Agents: How They Work and What They Do"
+sidebarTitle: "Overview"
+description: "Learn what a Botsmith AI agent is, how the system powers accurate responses, and what the agent lifecycle looks like from setup to deployment."
+---
+
+Botsmith agents are intelligent, always-on AI assistants built specifically for your institution. Each agent is trained on your own content — admissions guides, FAQs, policy documents, campus information — and deployed wherever students need help most. No developers or data scientists required.
+
+## What Is an Agent?
+
+An **agent** is your configured AI assistant. It has a name, a personality, a knowledge base, and one or more channels through which it talks to students. Think of it as a tireless staff member who has read every document you've ever published and can answer questions accurately, instantly, and at any hour of the day.
+
+Every agent you create in Botsmith is:
+
+- **Trained on your content** — it only knows what you teach it, keeping answers accurate and on-brand.
+- **Powered by RAG** — Retrieval-Augmented Generation means the AI searches your knowledge base before composing every reply, rather than guessing from general training data.
+- **Fully customizable** — name, tone, colors, logo, and behavior are all yours to define.
+- **Multi-channel** — deploy the same agent on your website, Slack, WhatsApp, or via a public link.
+
+## How the System Works
+
+Botsmith uses **Retrieval-Augmented Generation (RAG)** under the hood. Here's what happens every time a student sends a message:
+
+<Steps>
+  <Step title="Student sends a question">
+    The student types a message in the chat widget — for example, "What are the transfer application deadlines?"
+  </Step>
+  <Step title="Botsmith searches your knowledge base">
+    The system converts the question into a semantic query and retrieves the most relevant passages from your uploaded documents, URLs, and text snippets.
+  </Step>
+  <Step title="The AI composes a grounded answer">
+    The language model receives both the student's question and the retrieved context, then generates a response that is accurate to your content — not fabricated from general knowledge.
+  </Step>
+  <Step title="The answer is delivered">
+    The response appears in the chat interface, typically within a few seconds, along with any follow-up suggestions you've configured.
+  </Step>
+</Steps>
+
+<Note>
+  Because answers are grounded in your content, the agent will not speculate or hallucinate information that isn't in your knowledge base. If a question falls outside the agent's knowledge, it can be configured to escalate to a human or provide a fallback message.
+</Note>
+
+## The Agent Lifecycle
+
+Every Botsmith agent moves through the same lifecycle, from first creation to ongoing improvement.
+
+<CardGroup cols={2}>
+  <Card title="1. Create" icon="plus-circle" href="/quickstart">
+    Give your agent a name, choose its primary use case (admissions, helpdesk, campus info, etc.), and set up basic details in the Botsmith dashboard.
+  </Card>
+  <Card title="2. Connect Data" icon="database" href="/agents/connect-data">
+    Upload PDFs, DOCX files, or plain text. Add website URLs for Botsmith to crawl. Paste content directly. This becomes your agent's knowledge base.
+  </Card>
+  <Card title="3. Train" icon="brain" href="/agents/train-ai">
+    Botsmith automatically processes your content, chunks and indexes it, and makes it available for retrieval. Training typically completes in minutes.
+  </Card>
+  <Card title="4. Customize" icon="paintbrush" href="/agents/customize-brand">
+    Set your brand colors, upload your logo, write a custom greeting, and tune the agent's personality — formal, friendly, or somewhere in between.
+  </Card>
+  <Card title="5. Deploy" icon="rocket" href="/deployment/channels">
+    Embed the chat widget on your website, connect to Slack or WhatsApp, or share a public link. Your agent is live and available 24/7.
+  </Card>
+  <Card title="6. Improve" icon="chart-line" href="/analytics/overview">
+    Review conversation logs, identify gaps in the knowledge base, add or update content, and retrain. The agent gets smarter over time.
+  </Card>
+</CardGroup>
+
+## Core Concepts at a Glance
+
+<Tabs>
+  <Tab title="Knowledge Base">
+    The **knowledge base** is the collection of all data sources connected to your agent — uploaded files, crawled URLs, and pasted text. Everything the agent knows comes from here. You can add, update, or remove sources at any time, and retrain the agent to reflect changes.
+  </Tab>
+  <Tab title="RAG">
+    **Retrieval-Augmented Generation** is the technical approach that makes Botsmith agents accurate. Instead of relying solely on a large language model's built-in knowledge, Botsmith retrieves relevant chunks of *your* content before generating each answer. This keeps responses grounded in reality and institution-specific.
+  </Tab>
+  <Tab title="Personality">
+    The **agent personality** controls the tone, name, and behavior of your AI assistant. You decide whether the agent speaks formally or casually, what it's called, and how it greets students. A well-defined personality makes the experience feel like a natural extension of your institution's brand.
+  </Tab>
+  <Tab title="Widget">
+    The **widget** is the chat interface that appears on your website — typically as a floating button in the corner of the page. It's fully brandable and loads the agent for any visitor, any time, without requiring a login.
+  </Tab>
+</Tabs>
+
+## What Agents Can Do
+
+Beyond answering questions, Botsmith agents can be extended with **AI Actions** — integrations that let the agent take real-world steps on behalf of a student, such as booking an advising appointment, submitting a support ticket, or processing a payment. Actions are configured separately and are available on supported plans.
+
+<Tip>
+  Start with a focused use case — admissions FAQs, for example — and expand the knowledge base as you gain confidence. A narrowly scoped agent with high-quality content outperforms a broad agent with inconsistent data.
+</Tip>
+
+## Next Steps
+
+Now that you understand what an agent is and how it works, continue to the following guides to build your first agent:
+
+- [Connect Your Data Sources](/agents/connect-data) — upload files, add URLs, and paste content
+- [Train Your AI](/agents/train-ai) — process your knowledge base and keep it up to date
+- [Customize & Brand](/agents/customize-brand) — make the agent look and sound like your institution

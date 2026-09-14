@@ -1,0 +1,119 @@
+---
+title: "Embed the Botsmith Chat Widget on Your Website Today"
+sidebarTitle: "Website Embed"
+description: "Add Botsmith's AI chat widget to your university website with a single script tag. Customize colors, logo, and position — no coding required."
+---
+
+Embedding Botsmith on your university website gives students instant access to your AI assistant directly from any page — whether that's your admissions landing page, the student portal, or the campus homepage. The widget loads as a chat bubble and takes only a few minutes to go live.
+
+## What You'll Need
+
+Before you start, make sure you have:
+
+- A published Botsmith agent (see [Building Your First Agent](/quickstart))
+- Access to edit your website's HTML, or a CMS that supports custom script injection (e.g. WordPress, Squarespace, Drupal)
+- Your **Agent ID**, found in your Botsmith dashboard under **Settings → Embed**
+
+---
+
+## Embed Your Widget
+
+<Steps>
+  <Step title="Open the Embed Settings">
+    Log in to your [Botsmith dashboard](https://app.botsmith.pro) and select the agent you want to deploy. In the left sidebar, navigate to **Settings → Embed**.
+
+    You'll see your unique embed snippet pre-generated and ready to copy.
+  </Step>
+
+  <Step title="Copy the Script Snippet">
+    Click **Copy Snippet** to copy your personalised embed code. It will look like this:
+
+    <CodeGroup>
+      ```html Full Snippet
+      <!-- Botsmith Chat Widget -->
+      <script
+        src="https://cdn.botsmith.pro/widget.js"
+        data-agent-id="YOUR_AGENT_ID"
+        async
+      ></script>
+      ```
+
+      ```html With Optional Attributes
+      <!-- Botsmith Chat Widget -->
+      <script
+        src="https://cdn.botsmith.pro/widget.js"
+        data-agent-id="YOUR_AGENT_ID"
+        data-position="bottom-right"
+        data-primary-color="#003087"
+        data-greeting="Hi! How can I help you today?"
+        async
+      ></script>
+      ```
+    </CodeGroup>
+
+    <Note>
+      Replace `YOUR_AGENT_ID` with the actual ID shown in your dashboard. Each agent has a unique ID — make sure you use the correct one if you have multiple agents deployed.
+    </Note>
+  </Step>
+
+  <Step title="Paste the Snippet Into Your Website">
+    Paste the script tag just before the closing `</body>` tag on any page where you want the widget to appear. To show it site-wide, add it to your global layout or footer template.
+
+    **Common CMS locations:**
+
+    | Platform | Where to paste |
+    |---|---|
+    | WordPress | Appearance → Theme Editor → `footer.php`, or a custom HTML widget |
+    | Squarespace | Settings → Advanced → Code Injection → Footer |
+    | Drupal | Administration → Configuration → System → Page bottom |
+    | Webflow | Site Settings → Custom Code → Footer Code |
+  </Step>
+
+  <Step title="Verify the Widget Loads">
+    Visit your website in a browser and look for the Botsmith chat bubble in the corner of the screen. Click it to confirm the assistant responds correctly.
+
+    <Tip>
+      Test in an incognito window to see exactly what a first-time student visitor will experience, including any lead capture form you've configured.
+    </Tip>
+  </Step>
+</Steps>
+
+---
+
+## Customize the Widget Appearance
+
+You can control the look and feel of the chat bubble directly from the **Embed Settings** panel — no code edits required. Alternatively, pass the following `data-*` attributes on the script tag for more granular control.
+
+| Attribute | Description | Default |
+|---|---|---|
+| `data-position` | Widget position: `bottom-right` or `bottom-left` | `bottom-right` |
+| `data-primary-color` | Hex color for the chat header and buttons | `#6366f1` |
+| `data-logo` | URL of your institution's logo to display in the header | Botsmith logo |
+| `data-greeting` | Opening message shown when the widget first expands | Agent default |
+| `data-button-label` | Accessible label for the chat bubble button | `Chat with us` |
+
+<Info>
+  Color and logo changes you make in the dashboard are applied automatically — you don't need to update the script tag already on your site.
+</Info>
+
+---
+
+## Enable Lead Capture (Optional)
+
+Botsmith can display a short pre-chat form that collects a visitor's **name** and **phone number** before the conversation starts. This is useful for admissions teams who want to follow up with prospective students.
+
+To enable it, go to **Settings → Lead Capture** in your dashboard and toggle on **Collect visitor details before chat**. You can mark either field as required or optional.
+
+<Warning>
+  If you enable lead capture, ensure your university's privacy notice and cookie policy cover the collection of this personal data in line with FERPA, GDPR, or your applicable regulations.
+</Warning>
+
+---
+
+## Deploying on Multiple Pages
+
+You can embed the same agent across your entire website or restrict it to specific pages. To limit the widget to certain URLs, use the **Allowed Domains & Paths** list in **Settings → Embed**. Add path patterns such as `/admissions/*` or `/student-services/*` to control where the widget appears.
+
+<Tip>
+  Consider deploying different agents on different sections of your site — for example, an admissions-focused agent on your prospectus pages and a general helpdesk agent on the student portal.
+</Tip>

@@ -1,0 +1,116 @@
+---
+title: "Generate and Share a Public Chat Link for Your Agent"
+sidebarTitle: "Public Link"
+description: "Create a standalone URL for your Botsmith agent and share it anywhere — no website embed or technical setup required. Live in under a minute."
+---
+
+A public chat link gives you a fully hosted, standalone page where anyone can talk to your Botsmith agent. There's nothing to install, no code to paste, and no website required. Just generate the link and share it — in an email, on a poster, in a social media post, or anywhere else you communicate with students.
+
+This is the fastest way to get your agent in front of users, and it's a great option while your website embed is still being set up.
+
+---
+
+## Generate Your Public Link
+
+<Steps>
+  <Step title="Select Your Agent">
+    Log in to your [Botsmith dashboard](https://app.botsmith.pro) and select the agent you want to share. Make sure it has been published — draft agents cannot be accessed via public link.
+
+    <Note>
+      To publish an agent, go to the agent's **Overview** page and click **Publish**. Unpublished changes are saved as drafts and are not visible to end users.
+    </Note>
+  </Step>
+
+  <Step title="Open Share Settings">
+    In the left sidebar, navigate to **Settings → Share**. You'll see the **Public Link** section at the top of the page.
+  </Step>
+
+  <Step title="Enable the Public Link">
+    Toggle **Enable public chat link** to the on position. Your unique link is generated immediately:
+
+    ```text
+    https://chat.botsmith.pro/YOUR_AGENT_SLUG
+    ```
+
+    Click **Copy Link** to copy it to your clipboard.
+
+    <Tip>
+      Your agent slug is derived from your agent's name. You can customise it in **Settings → Share → Custom Slug** — for example, `chat.botsmith.pro/northbrook-admissions` is easier to share than a random string.
+    </Tip>
+  </Step>
+
+  <Step title="Test the Link">
+    Paste the link into a browser (or an incognito window to simulate a first-time visitor). Confirm that the chat page loads, your branding is correct, and the agent responds as expected.
+  </Step>
+</Steps>
+
+---
+
+## Customise the Chat Page
+
+The public chat page is branded with your agent's settings by default. You can further personalise it from **Settings → Share**:
+
+| Option | Description |
+|---|---|
+| **Page title** | The browser tab title and heading shown above the chat window |
+| **Welcome message** | A short line of introductory text displayed before the user sends their first message |
+| **Logo** | Your institution's logo, shown in the header of the chat page |
+| **Primary colour** | Hex colour used for buttons, the send icon, and the header bar |
+| **Background colour** | Page background colour — use your institution's brand palette |
+
+<Info>
+  Changes to the chat page appearance are applied in real time. Anyone visiting the link after you save will see the updated design immediately.
+</Info>
+
+---
+
+## Control Access to the Link
+
+By default, anyone with the link can open and use the chat page. You have two additional access options:
+
+**Password protection**
+Add a password in **Settings → Share → Access Control**. Visitors will be prompted to enter the password before the chat interface appears. This is useful for internal pilots or staff-only assistants.
+
+**Disable the link**
+Toggle **Enable public chat link** off at any time to immediately deactivate the URL. Anyone who visits it will see a "not available" message. Re-enabling it restores the same URL.
+
+<Warning>
+  Disabling the public link does not affect your website embed or other channel integrations. Each deployment channel is controlled independently.
+</Warning>
+
+---
+
+## Where to Share Your Public Link
+
+Because the public chat link is just a URL, you can drop it into virtually any communication channel:
+
+<CardGroup cols={2}>
+  <Card title="Email Campaigns" icon="envelope" href="/use-cases/admissions">
+    Include the link in prospectus emails, offer-holder updates, or enrolment reminders so recipients can ask follow-up questions instantly.
+  </Card>
+  <Card title="Social Media" icon="share-nodes" href="/use-cases/admissions">
+    Post the link on your institution's Instagram, Facebook, or X profile — especially useful during open day season or clearing.
+  </Card>
+  <Card title="Printed Materials" icon="print" href="/deployment/public-link#generate-a-qr-code">
+    Add the link (or a QR code pointing to it) to brochures, posters, and open day handouts for offline-to-online access.
+  </Card>
+  <Card title="QR Codes" icon="qrcode" href="/deployment/public-link#generate-a-qr-code">
+    Generate a QR code from the link and display it on campus signage, in student union spaces, or at information desks.
+  </Card>
+</CardGroup>
+
+---
+
+## Generate a QR Code
+
+Botsmith can generate a QR code for your public link automatically. Go to **Settings → Share** and click **Download QR Code**. You'll get a high-resolution PNG suitable for print.
+
+<Tip>
+  Use the **Custom Slug** feature before generating your QR code. A human-readable URL makes the QR code more trustworthy to prospective students who may be cautious about scanning unknown links.
+</Tip>
+
+---
+
+## Next Steps
+
+Once you've shared your public link, consider setting up the [Website Embed](/deployment/website-embed) to give students access to the same agent directly from your university's web pages. You can also expand reach further by connecting [additional channels](/deployment/channels) like Slack or WhatsApp.

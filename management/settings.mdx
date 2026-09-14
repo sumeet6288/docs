@@ -1,0 +1,176 @@
+---
+title: "Agent Settings, Team Management & Billing in Botsmith"
+sidebarTitle: "Settings"
+description: "Configure your AI agent's behavior, manage your knowledge base and widget, invite team members, handle billing, and generate API keys."
+---
+
+The Settings area is your central control panel for everything related to how your Botsmith assistant looks, behaves, and operates within your institution. Changes you make here take effect immediately — or after the next training run, where noted.
+
+## Agent Settings
+
+Configure the core identity and behavior of your AI assistant from the **Agent** tab inside Settings.
+
+<Steps>
+  <Step title="Set the agent name">
+    Give your assistant a name that reflects your institution's brand — for example, "Admissions Assistant" or "Campus Help Desk." This name appears in the chat widget header.
+  </Step>
+  <Step title="Define the personality">
+    Choose a tone from the personality slider: **Formal**, **Balanced**, or **Friendly**. This influences the language style of all AI-generated responses.
+  </Step>
+  <Step title="Set the primary language">
+    Select the default language for your assistant. Botsmith supports multiple languages — if you serve a multilingual student body, see the language settings below for additional options.
+  </Step>
+  <Step title="Write a greeting message">
+    Enter the opening message students see when the chat widget loads. Keep it welcoming and specific — for example: *"Hi there! I'm here to help with admissions questions. What can I assist you with today?"*
+  </Step>
+</Steps>
+
+<Tip>
+  Write your greeting message in the first person from the perspective of the assistant, not the institution. Personalized openings ("I'm here to help") consistently outperform generic ones ("Welcome to our chat service") in engagement metrics.
+</Tip>
+
+## Knowledge Base Management
+
+Your knowledge base is the foundation of your assistant's answers. Keep it current and comprehensive for the best performance.
+
+<CardGroup cols={2}>
+  <Card title="Add a Source" icon="plus" href="/agents/connect-data">
+    Upload a new document, paste a URL, or connect a data source. Supported formats include PDF, DOCX, TXT, and web pages. Changes trigger an automatic re-training run.
+  </Card>
+  <Card title="Update a Source" icon="arrow-rotate-right" href="/agents/connect-data">
+    Replace an existing document by clicking the source name and selecting **Re-upload**. Botsmith will re-train on the new content while keeping the old version live until training completes.
+  </Card>
+  <Card title="Remove a Source" icon="trash" href="/agents/connect-data">
+    Delete a source you no longer want your assistant to reference. The assistant will stop drawing on that content after the next training run.
+  </Card>
+  <Card title="View Training Status" icon="loader" href="/agents/train-ai">
+    Check the status indicator next to each source: **Active**, **Training**, or **Error**. Sources in an error state need to be re-uploaded or reviewed for formatting issues.
+  </Card>
+</CardGroup>
+
+<Note>
+  Re-training typically completes within a few minutes for small knowledge bases. Larger collections (50+ documents) may take up to 30 minutes. Your assistant continues to answer questions using the previous version of its knowledge base during this period.
+</Note>
+
+## Widget Settings
+
+Control how and where the chat widget appears on your institution's website or portal.
+
+- **Appearance:** Choose the widget color, button shape (circle or square), and whether to show the agent avatar.
+- **Position:** Set the widget to appear in the bottom-right or bottom-left corner of the page.
+- **Launch behavior:** Configure whether the widget opens automatically after a delay or waits for the student to click.
+- **Lead capture form:** Enable or disable the pre-chat form that collects student name, email, and student ID before the conversation begins. Collected data appears in the Conversation Logs.
+
+<Warning>
+  If you update your widget appearance settings, you do not need to reinstall the embed script on your website. Changes take effect automatically for all existing installations.
+</Warning>
+
+## AI Actions
+
+AI Actions let your assistant go beyond answering questions and actively complete tasks on behalf of students — such as booking appointments, submitting forms, or triggering payments. Configure them from the **AI Actions** tab in Settings.
+
+<Steps>
+  <Step title="Open Settings → AI Actions">
+    Select the **AI Actions** tab from the left-hand Settings menu to view all configured actions for the current agent.
+  </Step>
+  <Step title="Create a new action">
+    Click **New Action** and choose an action type: **Booking**, **Payment**, or **Form Submission**. Give the action a clear name that describes what it does — for example, "Book a Campus Tour" or "Pay Application Fee."
+  </Step>
+  <Step title="Configure the action parameters">
+    Fill in the required fields for your chosen action type. For bookings, connect your scheduling tool and specify available time slots. For payments, enter your payment provider credentials and the amount or product to charge. For form submissions, map the fields your assistant should collect to your destination form or system.
+  </Step>
+  <Step title="Set the trigger phrase">
+    Define the student intent that activates the action — for example, "I want to book a tour" or "I'd like to pay my deposit." Botsmith uses this phrase to recognize when to offer the action during a conversation.
+  </Step>
+  <Step title="Test and activate">
+    Use the **Preview** panel to walk through the action as a student would. Once you're satisfied the flow works correctly, toggle the action to **Active** to make it available in the live widget.
+  </Step>
+</Steps>
+
+<CardGroup cols={2}>
+  <Card title="Bookings" icon="calendar-check" href="/management/settings">
+    Let students schedule campus tours, advising appointments, or open-day registrations directly through the chat widget without leaving your website.
+  </Card>
+  <Card title="Payments" icon="credit-card" href="/management/settings">
+    Accept application fees, deposit payments, or event registrations inside the conversation, reducing drop-off caused by redirecting students to a separate payment portal.
+  </Card>
+  <Card title="Form Submissions" icon="file-pen" href="/management/settings">
+    Collect structured data — such as enquiry forms, feedback surveys, or support tickets — and route submissions directly to your CRM or student information system.
+  </Card>
+  <Card title="Action Logs" icon="list-check" href="/analytics/conversations">
+    Review a history of every action triggered by students, including status (completed, failed, or pending) and any error details, from the Action Logs panel.
+  </Card>
+</CardGroup>
+
+<Warning>
+  Payment actions involve the collection of financial data. Ensure your payment provider integration is configured with your institution's approved merchant account and that your checkout flow complies with PCI DSS requirements. Contact [support@botsmith.pro](mailto:support@botsmith.pro) if you need guidance on compliant payment setup.
+</Warning>
+
+## Team Members
+
+Invite colleagues and manage access levels from the **Team** tab.
+
+### Inviting a Team Member
+
+<Steps>
+  <Step title="Go to Settings → Team">
+    Open the Team tab from the left-hand Settings menu.
+  </Step>
+  <Step title="Click Invite Member">
+    Enter your colleague's institutional email address and select their role.
+  </Step>
+  <Step title="Choose a role">
+    Select one of the three available roles based on the level of access they need.
+  </Step>
+  <Step title="Send the invitation">
+    Click **Send Invite**. Your colleague will receive an email with a link to create their account and join your workspace.
+  </Step>
+</Steps>
+
+### Roles and Permissions
+
+| Role | Capabilities |
+|------|-------------|
+| **Admin** | Full access: manage agents, knowledge base, widget, team members, and billing. |
+| **Editor** | Create and edit agents and knowledge base content; view analytics and conversations. Cannot manage team members or billing. |
+| **Viewer** | Read-only access to analytics, conversation logs, and agent configuration. Cannot make any changes. |
+
+<Info>
+  Only Admin users can invite new team members, change roles, or remove colleagues from the workspace.
+</Info>
+
+## Billing
+
+Manage your subscription from the **Billing** tab.
+
+- **Current plan:** View your active plan name, billing cycle, and the features included.
+- **Upgrade:** Click **Upgrade Plan** to compare available tiers and select one that fits your institution's scale.
+- **Payment method:** Add or update a credit card or request an invoice-based billing arrangement for institutional procurement.
+- **Invoices:** Download past invoices as PDFs for your finance department.
+
+<Tip>
+  If your institution requires a purchase order or formal procurement process, contact the Botsmith support team at [support@botsmith.pro](mailto:support@botsmith.pro) to arrange enterprise billing terms.
+</Tip>
+
+## API Access
+
+Generate and manage API keys for integrating Botsmith with your institution's other platforms — such as your student information system, CRM, or custom web applications.
+
+<Steps>
+  <Step title="Go to Settings → API">
+    Open the API tab from the Settings menu.
+  </Step>
+  <Step title="Generate a new key">
+    Click **New API Key**, give it a descriptive label (e.g., "SIS Integration – Banner"), and click **Generate**.
+  </Step>
+  <Step title="Copy and store the key securely">
+    Your key is displayed only once. Copy it immediately and store it in your institution's secrets manager or password vault.
+  </Step>
+  <Step title="Manage existing keys">
+    Revoke any key at any time by clicking **Revoke** next to its label. Revoked keys stop working immediately.
+  </Step>
+</Steps>
+
+<Warning>
+  Never share API keys in emails, chat messages, or public repositories. If a key is compromised, revoke it immediately and generate a replacement.
+</Warning>

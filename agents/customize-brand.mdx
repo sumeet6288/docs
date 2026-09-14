@@ -1,0 +1,173 @@
+---
+title: "Customize Your Botsmith Agent: Branding and Appearance"
+sidebarTitle: "Customize & Brand"
+description: "Set your institution's colors, upload a logo, define the agent's personality and tone, and configure the chat widget appearance in Botsmith."
+---
+
+A great AI assistant doesn't just give accurate answers — it feels like a natural part of your institution's digital experience. Botsmith gives you full control over how your agent looks and sounds, from brand colors and logos to conversational tone and opening messages. No design skills or code required.
+
+## Opening the Customization Panel
+
+In the Botsmith dashboard, navigate to your agent and click the **Customize** tab. You'll find four sections: **Appearance**, **Identity**, **Personality**, and **Widget**. Changes you make are reflected live in the preview panel on the right side of the screen.
+
+<Tip>
+  Use the live preview throughout the customization process to see exactly how students will experience the chat widget before you publish any changes.
+</Tip>
+
+## Appearance: Colors and Logo
+
+Make the widget instantly recognizable as part of your institution.
+
+<Steps>
+  <Step title="Upload your logo">
+    Under **Appearance**, click **Upload Logo** and select your institution's logo file. Supported formats: PNG, JPG, SVG (recommended). The logo appears in the chat header and, optionally, on the widget launch button.
+
+    <Info>
+      For sharpest results, use an SVG or a PNG with a transparent background at least 200 × 200 px. Avoid logos with fine detail that won't read well at small sizes.
+    </Info>
+  </Step>
+  <Step title="Set your primary color">
+    Click the **Primary Color** swatch and enter your institution's hex code, or use the color picker. The primary color applies to the widget header, send button, and other key UI elements.
+  </Step>
+  <Step title="Set your accent color (optional)">
+    The **Accent Color** is used for highlights such as link underlines and focus rings. Choose a color that contrasts well with your primary for accessibility.
+  </Step>
+  <Step title="Choose a chat bubble style">
+    Select **Rounded** or **Square** corner styling for message bubbles. Rounded corners feel friendlier and more modern; square corners suit a more formal or corporate look.
+  </Step>
+</Steps>
+
+<Note>
+  Botsmith automatically checks that your color choices meet WCAG AA contrast requirements and will flag any combinations that may be hard to read for students with visual impairments.
+</Note>
+
+## Identity: Name and Avatar
+
+<Steps>
+  <Step title="Name your agent">
+    Under **Identity**, type a name for your agent in the **Agent Name** field. This name appears in the chat header and in any automated messages. Choose something approachable — many institutions use a campus mascot name, a friendly first name, or a clear label like *Admissions Assistant*.
+  </Step>
+  <Step title="Upload or choose an avatar">
+    Upload a custom avatar image (square, minimum 100 × 100 px), or choose from Botsmith's built-in avatar library. The avatar appears next to each message the agent sends, giving the conversation a human-feeling dynamic.
+  </Step>
+  <Step title="Set a display tagline (optional)">
+    Add a short subtitle beneath the agent's name in the chat header — for example, *Your 24/7 Admissions Guide* or *Here to help, anytime*. Keep it under 50 characters.
+  </Step>
+</Steps>
+
+## Personality: Tone and Behavior
+
+The personality settings determine *how* your agent communicates — not just what it knows.
+
+<Tabs>
+  <Tab title="Tone">
+    Use the **Tone** slider to position the agent on a spectrum from **Formal** to **Friendly**:
+
+    - **Formal** — professional, precise language suited to official communications. Recommended for financial aid or legal/policy topics.
+    - **Neutral** — clear and helpful without being stiff or overly casual. A good default for most university use cases.
+    - **Friendly** — warm, conversational, and encouraging. Works well for orientation, student services, and general helpdesk roles.
+
+    <Tip>
+      Consider your audience. A graduate admissions agent may benefit from a more formal tone, while an undergraduate student services agent might feel more welcoming with a friendly setting.
+    </Tip>
+  </Tab>
+  <Tab title="Opening Message">
+    The **Opening Message** is the first thing a student sees when they open the chat. Write a greeting that sets expectations and invites engagement. For example:
+
+    > *Hi there! 👋 I'm Aria, your Admissions Assistant. Ask me anything about applications, deadlines, requirements, or campus life — I'm here 24/7.*
+
+    Keep it under 200 characters and make sure it communicates what the agent can help with.
+  </Tab>
+  <Tab title="Fallback Message">
+    The **Fallback Message** appears when the agent can't find a relevant answer in its knowledge base. Use this to direct students to a human contact:
+
+    > *I don't have the answer to that one just yet. Please email admissions@youruni.edu or call our office at (555) 000-0000 and a team member will be happy to help.*
+
+    Always include a real escalation path so students are never left without options.
+  </Tab>
+  <Tab title="Suggested Prompts">
+    Add up to five **Suggested Prompts** — short clickable questions that appear at the start of a conversation. These guide students toward the most common topics and help them understand what the agent can do. Examples:
+    - *What are the application deadlines?*
+    - *How do I apply for financial aid?*
+    - *When does the fall semester start?*
+  </Tab>
+</Tabs>
+
+## Widget: Placement and Appearance
+
+The widget is the floating chat interface that lives on your website. Configure how and where it appears.
+
+<Steps>
+  <Step title="Choose the widget position">
+    Under **Widget**, select **Bottom Right** or **Bottom Left** to position the launch button. Bottom Right is the most widely recognized placement for chat widgets.
+  </Step>
+  <Step title="Set the launcher icon">
+    Choose between a **Chat Bubble** icon, your uploaded **Logo**, or a custom icon. The launcher is the button students click to open the chat — make it visible and recognizable.
+  </Step>
+  <Step title="Configure auto-open behavior (optional)">
+    Enable **Auto-Open** to have the widget pop open automatically after a set delay (in seconds) when a visitor lands on a specific page. Use this sparingly — on high-intent pages like an application form — to avoid interrupting every visitor.
+
+    <Warning>
+      Auto-open widgets can feel intrusive if triggered too frequently. Limit auto-open to one or two key pages and set a delay of at least 5 seconds to give visitors time to orient themselves.
+    </Warning>
+  </Step>
+  <Step title="Add a pre-chat form (optional)">
+    Enable the **Pre-Chat Form** to collect a student's name and email address before the conversation begins. This is useful for follow-up and for connecting chat conversations to your CRM or student information system.
+  </Step>
+</Steps>
+
+## Saving and Publishing Changes
+
+<Steps>
+  <Step title="Review the live preview">
+    Before saving, scroll through the preview panel on the right to confirm the widget looks and reads exactly as intended across both the open-chat and collapsed states.
+  </Step>
+  <Step title="Save your settings">
+    Click **Save Changes**. Customizations are saved to your agent immediately.
+  </Step>
+  <Step title="Publish to your live channels">
+    If your agent is already deployed, saved changes take effect on your live widget within a few minutes — no re-deployment needed. If you're setting up a new agent, proceed to your channel settings to embed the widget or connect to Slack and WhatsApp.
+  </Step>
+</Steps>
+
+<Info>
+  Customization settings are per-agent. If you manage multiple agents (for example, one for Admissions and one for the IT Help Desk), each can have its own distinct branding and personality.
+</Info>
+
+## Customization Checklist
+
+Use this checklist before going live with your agent:
+
+<CardGroup cols={2}>
+  <Card title="Brand" icon="palette" href="/agents/customize-brand#appearance-colors-and-logo">
+    - Logo uploaded ✓
+    - Primary and accent colors set ✓
+    - Color contrast checked ✓
+    - Chat bubble style chosen ✓
+  </Card>
+  <Card title="Identity" icon="id-card" href="/agents/customize-brand#identity-name-and-avatar">
+    - Agent name defined ✓
+    - Avatar set ✓
+    - Tagline added (optional) ✓
+  </Card>
+  <Card title="Personality" icon="face-smile" href="/agents/customize-brand#personality-tone-and-behavior">
+    - Tone selected ✓
+    - Opening message written ✓
+    - Fallback message includes escalation path ✓
+    - Suggested prompts added ✓
+  </Card>
+  <Card title="Widget" icon="window-restore" href="/agents/customize-brand#widget-placement-and-appearance">
+    - Position chosen ✓
+    - Launcher icon configured ✓
+    - Auto-open rules reviewed ✓
+    - Pre-chat form decision made ✓
+  </Card>
+</CardGroup>
+
+## Next Steps
+
+Your agent is trained, branded, and ready for students. Head to your channel settings to embed the widget on your website or connect additional channels:
+
+- [Website Embed](/deployment/website-embed) — copy and paste a single script tag into your site's HTML
+- [All Channels](/deployment/channels) — connect Slack, WhatsApp, and other integrations
+- [Public Link](/deployment/public-link) — share a standalone URL that hosts the chat interface, no embedding required

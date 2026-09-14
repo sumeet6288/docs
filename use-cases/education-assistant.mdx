@@ -1,0 +1,101 @@
+---
+title: "AI Education Assistant for Universities with Botsmith"
+sidebarTitle: "Education"
+description: "Deploy a Botsmith education assistant for course content, assignments, and academic queries — available 24/7 and trained on your own curriculum materials."
+---
+
+Students rarely have questions only during lecture hours. Doubts arise late at night before a submission deadline, over the weekend while reviewing notes, or in the middle of self-study when no instructor is available. Botsmith lets you deploy a course-aware AI education assistant that draws directly from your institution's own teaching materials — lecture notes, syllabi, reading lists, and assignment briefs — to give students accurate, curriculum-aligned academic support at any time.
+
+## What This Use Case Covers
+
+Your Botsmith education assistant supports students throughout their academic journey, covering:
+
+<CardGroup cols={2}>
+  <Card title="Course Content Queries" icon="book" href="/agents/connect-data">
+    Answer questions grounded in your uploaded lecture notes and study materials, keeping responses aligned with what you actually teach.
+  </Card>
+  <Card title="Assignment Guidance" icon="pencil" href="/agents/connect-data">
+    Help students understand assignment requirements, rubrics, submission formats, and deadline details from your uploaded briefs.
+  </Card>
+  <Card title="Syllabus & Schedule Clarification" icon="list-check" href="/agents/connect-data">
+    Clarify what topics are covered in each unit, the sequence of the curriculum, and what students should prepare for each class.
+  </Card>
+  <Card title="Reading & Resource Discovery" icon="magnifying-glass" href="/agents/connect-data">
+    Point students to the right sections of reading lists, reference materials, and supplementary resources relevant to their question.
+  </Card>
+  <Card title="Exam Preparation" icon="clipboard-list" href="/agents/train-ai">
+    Help students identify key topics, summarize units, and understand the scope of assessments based on your uploaded syllabi.
+  </Card>
+  <Card title="Academic Policy Queries" icon="scale-balanced" href="/agents/connect-data">
+    Answer questions about submission policies, plagiarism guidelines, extension procedures, and grading criteria.
+  </Card>
+</CardGroup>
+
+## What Data to Upload
+
+Your education assistant's effectiveness is directly tied to the quality and completeness of your course materials. Upload the following for each course or subject you want the assistant to support:
+
+- **Lecture notes and slides** — the primary content the assistant will draw from to answer subject-specific questions
+- **Course syllabi** — unit-by-unit topic breakdowns, learning outcomes, and assessment schedules
+- **Assignment briefs** — task descriptions, submission requirements, marking criteria, and deadlines
+- **Reading lists** — required and recommended texts, with chapter or section references where available
+- **Past exam papers or sample questions** — to help students understand the format and scope of assessments
+- **Academic policy documents** — attendance rules, submission guidelines, academic integrity policies
+
+<Tip>
+  Upload materials at the **course or module level** rather than dumping all content into a single assistant. Creating separate assistants per course — or using Botsmith's topic-tagging feature to segment content — keeps answers focused and accurate.
+</Tip>
+
+## How to Configure Your Education Assistant
+
+<Steps>
+  <Step title="Create a new assistant">
+    In your Botsmith dashboard, click **New Assistant** and select the **Education Assistant** template. This template is configured with an instructional tone appropriate for academic support, designed to guide and explain rather than simply state answers.
+  </Step>
+  <Step title="Upload your course materials">
+    Go to the **Knowledge** tab and upload your lecture notes, syllabi, assignment briefs, and reading lists. Botsmith parses and indexes the content so the assistant can reference specific topics, chapters, and task requirements in its responses.
+  </Step>
+  <Step title="Set the assistant's academic scope">
+    Use the **Scope** setting to define the subjects or courses this assistant covers. Clearly scoped assistants avoid giving incorrect cross-subject responses. Add an introductory message that names the course — for example, *"Hi, I'm your study assistant for Introduction to Marketing. Ask me anything about the course content, assignments, or upcoming topics."*
+  </Step>
+  <Step title="Configure academic integrity guardrails">
+    In the **Settings** tab, enable the **Academic Integrity Mode** option. This instructs the assistant to guide students toward understanding concepts and completing their own work — rather than generating answers, essays, or code to submit directly. It adds a note to relevant responses encouraging original thinking.
+  </Step>
+  <Step title="Add instructor-specific preferences (optional)">
+    Use the **Custom Instructions** field to provide any course-specific guidance — for example, *"Always refer students to Chapter 3 of the course text when answering questions about market segmentation"* or *"Remind students that late submissions require prior email approval from the instructor."*
+  </Step>
+  <Step title="Test with student-style questions">
+    In **Preview** mode, test the assistant with the kind of questions students actually ask — informal, vague, or incomplete queries. Make sure the assistant asks clarifying questions when needed and doesn't fabricate information outside its knowledge base.
+  </Step>
+  <Step title="Share with students">
+    Deploy the assistant to your LMS (Learning Management System), course page, or student portal. You can embed it as a chat widget or share the direct link. Announce it to students at the start of term so they know it's available for out-of-hours support.
+  </Step>
+</Steps>
+
+## Expected Outcomes
+
+<CardGroup cols={3}>
+  <Card title="24/7 Academic Support" icon="moon" href="/deployment/channels">
+    Students get help with their studies at any hour — including nights, weekends, and holiday periods when instructors are unavailable.
+  </Card>
+  <Card title="Curriculum-Aligned Answers" icon="bullseye" href="/agents/train-ai">
+    Responses are grounded in your own teaching materials, not generic internet content, keeping support accurate to what you teach.
+  </Card>
+  <Card title="Reduced Instructor Overhead" icon="chalkboard-user" href="/analytics/conversations">
+    Instructors and teaching assistants spend less time answering repetitive content and logistics questions over email.
+  </Card>
+</CardGroup>
+
+<Note>
+  The Botsmith education assistant is a support and guidance tool. It works best for clarifying concepts, navigating course materials, and explaining requirements. It is not a replacement for academic instruction, assessment feedback, or one-on-one mentoring by qualified educators.
+</Note>
+
+## Getting the Best Results from Your Education Assistant
+
+<Info>
+  For large courses with multiple modules or units, consider creating a **separate assistant per unit or semester block** and linking them from your LMS. This keeps the knowledge base focused and makes it far easier to update content each semester without affecting other courses.
+</Info>
+
+<Tip>
+  Ask your teaching assistants to spend 30 minutes testing the assistant before each term begins. They are closest to the kinds of questions students ask and will quickly surface gaps in the knowledge base that you can fill before students start relying on the assistant.
+</Tip>

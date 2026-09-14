@@ -1,0 +1,129 @@
+---
+title: "Train Your AI: Managing the Botsmith Knowledge Base"
+sidebarTitle: "Train Your AI"
+description: "Understand how Botsmith processes your content, run and monitor training, update your knowledge base, and keep your AI agent accurate over time."
+---
+
+Adding data sources to Botsmith is only the first step — training is where the magic happens. When you train your agent, Botsmith reads every connected source, breaks the content into searchable chunks, and indexes it so the AI can retrieve precise answers instantly. This guide walks you through the training process and explains how to keep your knowledge base accurate as your institution's information evolves.
+
+## How Botsmith Processes Your Content
+
+When you trigger a training run, Botsmith performs the following steps automatically:
+
+<Steps>
+  <Step title="Content extraction">
+    Botsmith reads each data source — parsing text from PDFs and DOCX files, extracting copy from crawled web pages, and reading pasted text directly.
+  </Step>
+  <Step title="Chunking">
+    The extracted text is split into smaller, semantically meaningful passages. Chunking allows the retrieval system to pinpoint the exact section of a document that answers a student's question, rather than returning entire files.
+  </Step>
+  <Step title="Embedding">
+    Each chunk is converted into a numerical vector (an *embedding*) that captures the meaning of the text. These embeddings are stored and optimized for fast semantic similarity search at query time.
+  </Step>
+  <Step title="Indexing">
+    The chunks and their embeddings are indexed and linked back to their source documents. Your agent's knowledge base is now live and ready to retrieve answers.
+  </Step>
+</Steps>
+
+<Info>
+  The entire training process is automatic — you never need to label data, write prompts, or configure a pipeline. Botsmith handles all of it behind the scenes.
+</Info>
+
+## Running a Training Cycle
+
+<Steps>
+  <Step title="Open the Knowledge Base tab">
+    Navigate to your agent in the Botsmith dashboard and click **Knowledge Base**. Sources with a **Pending** status are queued and waiting to be processed.
+  </Step>
+  <Step title="Review pending sources">
+    Confirm that all new or updated sources are listed as **Pending**. If a source you recently edited still shows **Trained**, click the refresh icon next to it to mark it for reprocessing.
+  </Step>
+  <Step title="Start training">
+    Click **Train Agent**. Botsmith begins processing all pending sources. A progress indicator shows the overall status, and each source row updates in real time.
+
+    <Note>
+      Training time depends on the volume of content. Most knowledge bases — up to a few hundred pages — complete in under five minutes. Very large crawls with hundreds of web pages may take longer.
+    </Note>
+  </Step>
+  <Step title="Confirm completion">
+    When training finishes, all sources display a **Trained** status and a timestamp showing when they were last processed. Your agent immediately begins using the updated knowledge base for new conversations.
+  </Step>
+</Steps>
+
+## Training Status Reference
+
+| Status | Meaning |
+|--------|---------|
+| **Pending** | Source has been added or updated and is queued for the next training run. |
+| **Training** | Botsmith is actively processing this source. |
+| **Trained** | Source has been successfully indexed and is live in the knowledge base. |
+| **Error** | Botsmith encountered a problem processing this source. See the error details and resolve the issue before retraining. |
+
+<Warning>
+  If a source shows an **Error** status, the rest of your knowledge base is unaffected — only that source is skipped. Click the error icon to see what went wrong (common causes: password-protected PDFs, inaccessible URLs, or unsupported file encoding). Fix the issue and retrain to include it.
+</Warning>
+
+## Updating Your Knowledge Base
+
+Your institution's information changes every semester. Here's how to handle the most common update scenarios:
+
+<Tabs>
+  <Tab title="Replacing a File">
+    If you publish a new version of a document (e.g., an updated student handbook), remove the old file from your sources list, upload the new version, and run training again. This ensures the agent only references current information.
+  </Tab>
+  <Tab title="Refreshing a URL">
+    When a web page you've indexed is updated — for example, a revised tuition page — open the source row and click **Re-crawl**. This flags the URL as Pending so the next training run picks up the latest content.
+  </Tab>
+  <Tab title="Editing Pasted Text">
+    Open any pasted-text source and make your changes directly in the editor. Saving the edits automatically marks the source as Pending. Run training to apply the update.
+  </Tab>
+  <Tab title="Removing Outdated Content">
+    Select any source and click **Remove**. The source is deleted from the list. Run training after removal so the agent's index no longer includes that content — simply deleting the source without retraining leaves old chunks in the index temporarily.
+  </Tab>
+</Tabs>
+
+## Testing Your Agent After Training
+
+Before announcing your agent to students, always verify that it responds accurately to a range of questions.
+
+<Steps>
+  <Step title="Open the Test Chat">
+    On your agent's dashboard page, click **Preview** or **Test Chat** to open an in-browser conversation window.
+  </Step>
+  <Step title="Ask representative questions">
+    Test with questions that cover different sections of your knowledge base — admissions deadlines, financial aid processes, campus services, contact information. Include both straightforward factual questions and more open-ended queries.
+  </Step>
+  <Step title="Evaluate the responses">
+    Check that answers are accurate, appropriately scoped, and consistent with your source content. If a response is incorrect or vague, trace it back to the relevant source and improve the content there.
+  </Step>
+  <Step title="Retrain as needed">
+    After editing any sources to improve quality, run another training cycle and re-test. Repeat until you're confident in the agent's responses.
+  </Step>
+</Steps>
+
+<Tip>
+  Create a short test script — a list of 10–20 sample questions — that you run after every major update. This makes quality assurance fast and consistent, especially at the start of a new academic year when content changes significantly.
+</Tip>
+
+## Keeping Your Knowledge Base Healthy
+
+<CardGroup cols={2}>
+  <Card title="Schedule Regular Reviews" icon="calendar" href="/agents/connect-data">
+    Set a recurring reminder each semester to audit your sources. Remove expired announcements, update policy documents, and re-crawl key web pages to keep answers current.
+  </Card>
+  <Card title="Monitor Conversations" icon="messages" href="/analytics/conversations">
+    Review conversation logs for questions the agent couldn't answer or answered incorrectly. These gaps reveal exactly what content is missing from your knowledge base.
+  </Card>
+  <Card title="Add Content Incrementally" icon="circle-plus" href="/agents/connect-data">
+    You don't have to load everything at once. Start with your most-asked questions, train, deploy, and expand the knowledge base over time based on real student interactions.
+  </Card>
+  <Card title="Avoid Conflicting Information" icon="triangle-exclamation" href="/help/troubleshooting">
+    If two sources contradict each other — for example, two versions of the same policy — the agent may produce inconsistent answers. Audit for duplicates and remove outdated sources promptly.
+  </Card>
+</CardGroup>
+
+## Next Steps
+
+With a trained agent ready to answer questions, personalize how it looks and sounds to match your institution's identity:
+
+- [Customize & Brand](/agents/customize-brand) — set colors, upload your logo, and define your agent's personality

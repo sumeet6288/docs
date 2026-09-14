@@ -1,0 +1,74 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Botsmith",
+  "theme": "almond",
+  "favicon": "https://media.brand.dev/38928f19-50a4-40ea-99a2-660f37fb1aa4.svg",
+  "colors": {
+    "primary": "#f9b733",
+    "light": "#d463e3"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Building Your Agent",
+            "pages": [
+              "agents/overview",
+              "agents/connect-data",
+              "agents/train-ai",
+              "agents/customize-brand"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/website-embed",
+              "deployment/channels",
+              "deployment/public-link"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "use-cases/admissions",
+              "use-cases/student-helpdesk",
+              "use-cases/campus-information",
+              "use-cases/education-assistant"
+            ]
+          },
+          {
+            "group": "Analytics & Management",
+            "pages": [
+              "analytics/overview",
+              "analytics/conversations",
+              "management/settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "Support",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

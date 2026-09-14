@@ -1,0 +1,112 @@
+---
+title: "Conversation Logs: Review, Filter & Export Chat Data"
+sidebarTitle: "Conversations"
+description: "Browse full chat transcripts, filter by status or keyword, flag sessions for review, and export conversation data to improve your AI assistant."
+---
+
+The Conversation Logs section gives you a complete, searchable record of every chat session your AI assistant has handled. Reading real conversations is the fastest way to understand how students experience your assistant and identify exactly where responses can be improved.
+
+## Navigating the Conversation List
+
+When you open **Conversations** from the left sidebar, you see a paginated list of all sessions sorted by most recent. Each row shows:
+
+- **Date and time** the conversation started
+- **Visitor name and contact** (if collected via the lead capture form)
+- **Agent** that handled the session
+- **Status** — Resolved, Escalated, or Abandoned
+- **Duration** and message count
+- A **flag indicator** if the conversation has been marked for review
+
+Click any row to open the full transcript in the detail pane on the right.
+
+## Reading a Transcript
+
+The transcript view shows every message exchanged in the session, in chronological order, with clear labels distinguishing student messages from AI responses. If the conversation was escalated, the handoff point is marked with a timestamp and the name of the team member who took over.
+
+<Info>
+  Visitor details — including name, email, and student ID if collected — appear in the **Visitor Info** panel on the right side of the transcript view. This information is only captured if you have the lead capture form enabled in your widget settings.
+</Info>
+
+## Filtering Conversations
+
+Use the filter bar above the conversation list to find exactly the sessions you need.
+
+<Steps>
+  <Step title="Filter by date range">
+    Click the date picker and select a preset or enter a custom range. This is useful for reviewing conversations that occurred during a specific event, such as an open day or registration period.
+  </Step>
+  <Step title="Filter by status">
+    Choose **Resolved**, **Escalated**, or **Abandoned** from the status dropdown. Filtering for escalated conversations is especially useful for identifying questions your AI couldn't handle confidently.
+  </Step>
+  <Step title="Search by keyword">
+    Type any word or phrase into the search bar to find conversations containing that text. Botsmith searches both student messages and AI responses, so you can locate all sessions where a specific topic came up.
+  </Step>
+  <Step title="Filter by agent or department">
+    If you manage multiple assistants, use the agent and department dropdowns to scope your results to a single deployment.
+  </Step>
+</Steps>
+
+<Tip>
+  Combine a keyword search with the "Escalated" status filter to find all the times students asked about a specific topic and didn't get a satisfactory answer — this is a powerful way to build your next knowledge base update list.
+</Tip>
+
+## Flagging Conversations for Review
+
+If you find a conversation that needs follow-up — whether the AI gave an incorrect answer, a student reported an issue, or you want a colleague to review the exchange — you can flag it directly from the transcript.
+
+<Steps>
+  <Step title="Open the transcript">
+    Click the conversation row to open the full chat detail.
+  </Step>
+  <Step title="Click the flag icon">
+    Select the flag icon in the top-right corner of the transcript pane. Choose a reason from the dropdown: **Incorrect Answer**, **Needs Follow-Up**, **Training Opportunity**, or **Other**.
+  </Step>
+  <Step title="Add an optional note">
+    Type a short note to give context to the colleague or team member who will review the flag. Then click **Save Flag**.
+  </Step>
+</Steps>
+
+Flagged conversations appear in the **Flagged** filter tab at the top of the conversation list, making it easy to work through your review queue as a team.
+
+<Note>
+  Flagged conversations are visible to all Admin and Editor role members on your account. Use the note field to assign ownership or describe the action required.
+</Note>
+
+## Using Conversations to Improve Your Agent
+
+The most effective way to improve your AI assistant is to read real conversations regularly. Look for the following patterns:
+
+<CardGroup cols={2}>
+  <Card title="Repeated Unanswered Questions" icon="circle-question" href="/analytics/overview">
+    If the same question appears in multiple escalated or abandoned sessions, add a clear, direct answer to your knowledge base.
+  </Card>
+  <Card title="Misunderstood Phrasing" icon="message-xmark" href="/agents/train-ai">
+    If the AI responds accurately to one phrasing but not another, add alternative phrasings of that question to your FAQ documents.
+  </Card>
+  <Card title="Outdated Information" icon="calendar-xmark" href="/agents/connect-data">
+    If students are asking about deadlines, fees, or policies that have changed, update the relevant knowledge base source and trigger a re-training run.
+  </Card>
+  <Card title="Positive Exchanges" icon="thumbs-up" href="/analytics/conversations">
+    Review high-rated conversations to understand what makes an answer effective — length, tone, specificity — and replicate that pattern in other content.
+  </Card>
+</CardGroup>
+
+## Exporting Conversation Data
+
+Export conversation records for compliance, institutional reporting, or offline analysis.
+
+<Steps>
+  <Step title="Apply your filters">
+    Set the filters to match the scope of data you want to export — date range, status, agent, or keyword.
+  </Step>
+  <Step title="Select conversations (optional)">
+    To export specific conversations, check the boxes on the left of each row. Leave all boxes unchecked to export all conversations matching your current filters.
+  </Step>
+  <Step title="Click Export">
+    Select **Export** in the top-right corner. Choose **CSV** for raw data or **PDF** for formatted transcripts. A download will begin automatically.
+  </Step>
+</Steps>
+
+<Warning>
+  Exported conversation files may contain personally identifiable information (PII) submitted by students. Handle exports in accordance with your institution's data privacy policy and applicable regulations such as FERPA.
+</Warning>

@@ -1,0 +1,99 @@
+---
+title: "Analytics Dashboard: Metrics & Performance Insights"
+sidebarTitle: "Analytics"
+description: "Monitor your AI assistant's performance with real-time metrics, KPIs, and actionable insights to continuously improve student support."
+---
+
+The Botsmith Analytics dashboard gives you a live view of how your AI assistant is performing across every department and touchpoint. Use it to spot trends, identify knowledge gaps, and make data-driven decisions that improve the student experience over time.
+
+## Key Metrics
+
+Your dashboard surfaces four core KPIs at a glance. Each metric updates in real time and reflects the filters you apply at the top of the page.
+
+<CardGroup cols={2}>
+  <Card title="Total Conversations" icon="comments" href="/analytics/conversations">
+    The total number of chat sessions initiated within your selected date range. Use this to track engagement volume and seasonal demand spikes (e.g., enrollment periods).
+  </Card>
+  <Card title="Resolution Rate" icon="circle-check" href="/analytics/conversations">
+    The percentage of conversations resolved by the AI without escalation. A higher rate signals a well-trained knowledge base and clear, complete answers.
+  </Card>
+  <Card title="Satisfaction Score" icon="star" href="/analytics/conversations">
+    An aggregate rating collected via the optional post-chat feedback prompt. Scores range from 1–5 and help you gauge the quality of responses from the student's perspective.
+  </Card>
+  <Card title="Average Response Time" icon="clock" href="/analytics/overview">
+    The median time between a student's message and the AI's reply. Botsmith targets sub-second responses; spikes here may indicate configuration or integration issues.
+  </Card>
+</CardGroup>
+
+## Filtering Your Data
+
+Narrow your analytics to the exact context you need using the filter bar at the top of the dashboard.
+
+<Steps>
+  <Step title="Set a date range">
+    Click the date picker and choose a preset (Last 7 days, Last 30 days, This semester) or enter a custom start and end date. All metrics and charts update instantly.
+  </Step>
+  <Step title="Filter by department">
+    Select one or more departments (e.g., Admissions, Financial Aid, IT Helpdesk) to isolate performance for a specific team's agent configuration.
+  </Step>
+  <Step title="Filter by agent">
+    If you have multiple AI assistants deployed, use the agent dropdown to view metrics for a single assistant or compare across all agents simultaneously.
+  </Step>
+</Steps>
+
+<Tip>
+  Combine the department and agent filters during peak periods — like orientation week or registration deadlines — to quickly pinpoint which areas are seeing the highest volume and whether your knowledge base is keeping up.
+</Tip>
+
+## Top Questions
+
+The **Top Questions** table lists the most frequently asked queries within your selected filters, ranked by volume. Use this report to:
+
+- Confirm that your most common questions are answered accurately and confidently.
+- Prioritize knowledge base updates when high-volume questions also show low satisfaction scores.
+- Spot emerging topics you haven't yet documented.
+
+## Knowledge Gap Report
+
+The **Knowledge Gap** report is one of the most valuable tools in the dashboard. It surfaces conversations where the AI was unable to provide a confident answer — either escalating to a human agent or responding with a fallback message.
+
+<Note>
+  A question appearing in the Knowledge Gap report doesn't mean your AI failed — it means you have a clear, actionable signal about what to add to your knowledge base next.
+</Note>
+
+Each entry in the report shows:
+
+- The original student question
+- The number of times it was asked without a satisfactory answer
+- The department and agent where it occurred
+- A direct link to the conversation transcript
+
+Review this report weekly and use it to guide your next knowledge base update cycle.
+
+## Performance Over Time
+
+The **Trends** chart plots your four KPIs over the selected date range so you can visualize improvement (or regression) after knowledge base updates, new agent deployments, or seasonal changes in student demand.
+
+<Info>
+  Satisfaction scores and resolution rates typically improve within 24–48 hours of a knowledge base refresh, once re-training is complete. Use the Trends chart to confirm the impact of each update.
+</Info>
+
+## Exporting Analytics Data
+
+To export your analytics for institutional reporting or external dashboards:
+
+<Steps>
+  <Step title="Apply your filters">
+    Set the date range, department, and agent filters to match the data scope you need for your report.
+  </Step>
+  <Step title="Click Export">
+    Select **Export** in the top-right corner of the dashboard. Choose between CSV (for spreadsheet analysis) or PDF (for presentation-ready summaries).
+  </Step>
+  <Step title="Download your report">
+    Your file will be generated and downloaded automatically. Large date ranges may take a few seconds to compile.
+  </Step>
+</Steps>
+
+<Tip>
+  Schedule a monthly export at the end of each month to maintain a consistent record for your institution's reporting requirements.
+</Tip>

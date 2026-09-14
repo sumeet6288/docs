@@ -1,0 +1,95 @@
+{
+  "projectType": "saas",
+  "projectName": "Botsmith",
+  "projectDescription": "An AI-powered student support platform that enables universities and colleges to deploy custom AI assistants for admissions, student helpdesk, campus information, and 24/7 academic support.",
+  "theme": "almond",
+  "primaryColor": "#f9b733",
+  "lightColor": "#d463e3",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Building Your Agent",
+            "pages": [
+              "agents/overview",
+              "agents/connect-data",
+              "agents/train-ai",
+              "agents/customize-brand"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/website-embed",
+              "deployment/channels",
+              "deployment/public-link"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "use-cases/admissions",
+              "use-cases/student-helpdesk",
+              "use-cases/campus-information",
+              "use-cases/education-assistant"
+            ]
+          },
+          {
+            "group": "Analytics & Management",
+            "pages": [
+              "analytics/overview",
+              "analytics/conversations",
+              "management/settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "Support",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Custom AI agent creation trained on your own content and data sources",
+    "No-code setup — build and deploy without technical expertise",
+    "Multi-channel deployment: website embed, Slack, WhatsApp, and more",
+    "AI Actions for real-world tasks like bookings and payments",
+    "Smart analytics dashboard with performance insights",
+    "RAG (Retrieval-Augmented Generation) technology for accurate responses",
+    "Brand customization: colors, logo, personality, and widget appearance",
+    "Enterprise-grade security with encryption and compliance",
+    "Support for PDF, DOCX, TXT, and website content as data sources",
+    "24/7 automated student support across admissions, helpdesk, and campus info"
+  ],
+  "publicApiSurface": [
+    "Agent creation and training workflow",
+    "Data source ingestion (PDF, DOCX, TXT, website URLs)",
+    "Widget embed code generation",
+    "Public chat link sharing",
+    "Multi-channel integrations (website, Slack, WhatsApp)",
+    "Brand and appearance customization settings",
+    "Conversation analytics and reporting",
+    "AI Actions configuration (bookings, payments)"
+  ]
+}

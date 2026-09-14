@@ -1,0 +1,221 @@
+---
+title: "Botsmith Account Setup: Profile, Team, and Billing"
+sidebarTitle: "Account Setup"
+description: "Create your Botsmith account, configure your institution profile, manage team members, and understand billing plans and usage limits."
+---
+
+Your Botsmith account is the foundation everything else is built on — your agents, your team, your branding, and your billing all live here. This guide walks you through creating an account, completing your institution profile, inviting colleagues, and choosing the right plan for your needs.
+
+## Create your account
+
+Navigate to [botsmith.pro](https://botsmith.pro) and click **Get Started Free** in the top navigation bar. You can sign up with a work email address or authenticate directly with Google or Microsoft SSO — whichever your institution prefers.
+
+<Steps>
+  <Step title="Choose your sign-up method">
+    On the registration page, select one of the following:
+    - **Email and password** — Enter your institutional email address (e.g., `you@university.edu`) and create a strong password. Botsmith will send a verification email to confirm your address.
+    - **Sign in with Google** — Authenticate using your Google Workspace account. No password required.
+    - **Sign in with Microsoft** — Authenticate using your Microsoft 365 or Azure AD account.
+
+    <Tip>
+      Use your institutional email address rather than a personal one. This makes it easier to transfer account ownership, add team members from the same domain, and comply with your institution's IT policies.
+    </Tip>
+  </Step>
+  <Step title="Verify your email">
+    If you registered with email and password, check your inbox for a verification message from `noreply@botsmith.pro` and click the confirmation link. The link expires after 24 hours.
+
+    <Note>
+      If you don't see the verification email within a few minutes, check your spam or junk folder. If it's not there, return to the registration page and click **Resend Verification Email**.
+    </Note>
+  </Step>
+  <Step title="Complete your institution profile">
+    After verifying your email, Botsmith prompts you to set up your institution profile. Fill in the following fields:
+
+    | Field | Description |
+    |---|---|
+    | **Institution name** | Your university or college's full official name |
+    | **Institution type** | University, college, community college, or other |
+    | **Country / region** | Used for compliance defaults and support timezone |
+    | **Primary department** | The team managing Botsmith (e.g., IT, Student Affairs) |
+    | **Estimated student population** | Helps Botsmith recommend the right plan |
+
+    Upload your institution's **logo** (PNG or SVG, minimum 200×200 px). This appears as the default avatar for any agents you create and in your dashboard header.
+
+    Click **Save Profile** to continue.
+  </Step>
+</Steps>
+
+---
+
+## Navigate the dashboard
+
+Once your profile is saved, you land on the **Botsmith dashboard** — your command center for everything on the platform.
+
+<CardGroup cols={2}>
+  <Card
+    title="Agents"
+    icon="robot"
+    href="/agents/overview"
+  >
+    Create, train, and manage all your AI assistants from a single view. Each agent has its own knowledge base, appearance settings, and deployment channels.
+  </Card>
+  <Card
+    title="Analytics"
+    icon="chart-bar"
+    href="/analytics/overview"
+  >
+    Track conversation volume, resolution rates, top questions, and student satisfaction scores across all your deployed agents.
+  </Card>
+  <Card
+    title="Team"
+    icon="users"
+    href="/account-setup#manage-your-team"
+  >
+    Invite colleagues, assign roles, and control who can edit agents, view analytics, or manage billing.
+  </Card>
+  <Card
+    title="Settings"
+    icon="gear"
+    href="/account-setup#account-settings"
+  >
+    Update your institution profile, manage integrations, configure security options, and handle billing and plan upgrades.
+  </Card>
+</CardGroup>
+
+---
+
+## Manage your team
+
+Botsmith supports multi-user workspaces so your admissions team, IT department, and student affairs staff can all collaborate within a single account.
+
+### Invite team members
+
+From the dashboard, go to **Settings → Team** and click **Invite Member**. Enter your colleague's work email address and assign them a role.
+
+Botsmith offers three roles:
+
+| Role | Permissions |
+|---|---|
+| **Admin** | Full access: create and delete agents, manage billing, invite and remove team members, view all analytics |
+| **Editor** | Create and edit agents, upload content, customize appearance, deploy to channels — cannot manage billing or team membership |
+| **Viewer** | Read-only access to agents and analytics — cannot make changes or deploy |
+
+Your invited colleague receives an email invitation with a link to join your workspace. The link expires after 7 days. You can resend it from the **Team** page if needed.
+
+<Note>
+  The number of team member seats available depends on your plan. See the [Billing and plans](#billing-and-plans) section below for details. Admins can always see your current seat usage on the **Team** page.
+</Note>
+
+### Remove a team member
+
+To remove someone from your workspace, go to **Settings → Team**, find their name in the list, click the **⋯** menu next to their account, and select **Remove Member**. Their access is revoked immediately. Any agents or content they created remain in your workspace.
+
+---
+
+## Account settings
+
+Keep your account information accurate and secure by reviewing these settings periodically.
+
+### Update your institution profile
+
+Go to **Settings → Institution Profile** to edit your institution name, logo, contact details, or primary department. Changes take effect immediately across your dashboard and any agent default branding that inherits from your profile.
+
+### Change your password
+
+Go to **Settings → Security → Change Password**. Enter your current password, then your new password twice to confirm. Botsmith enforces a minimum of 12 characters with at least one uppercase letter, one number, and one special character.
+
+<Tip>
+  Enable **Two-Factor Authentication (2FA)** under **Settings → Security** for an additional layer of protection. Botsmith supports authenticator apps (Google Authenticator, Authy) and SMS codes.
+</Tip>
+
+### Manage connected integrations
+
+If you've connected Botsmith to Slack, WhatsApp, or other platforms, you can review and revoke those connections under **Settings → Integrations**. Disconnecting an integration takes your agent offline on that channel but does not affect other deployment channels.
+
+---
+
+## Billing and plans
+
+Botsmith offers tiered plans designed to scale with your institution's needs. You can view your current plan, usage, and upcoming invoice at any time under **Settings → Billing**.
+
+### Available plans
+
+<CardGroup cols={2}>
+  <Card
+    title="Starter"
+    icon="seedling"
+    href="https://botsmith.pro/pricing"
+  >
+    Best for small colleges getting started. Includes 1 agent, up to 3 team members, 1,000 conversations/month, and website embed deployment.
+  </Card>
+  <Card
+    title="Growth"
+    icon="chart-line"
+    href="https://botsmith.pro/pricing"
+  >
+    For growing institutions. Includes 5 agents, up to 10 team members, 10,000 conversations/month, and all deployment channels.
+  </Card>
+  <Card
+    title="Pro"
+    icon="award"
+    href="https://botsmith.pro/pricing"
+  >
+    For universities with high support volume. Includes 20 agents, unlimited team members, 50,000 conversations/month, and AI Actions.
+  </Card>
+  <Card
+    title="Enterprise"
+    icon="building"
+    href="https://botsmith.pro/pricing"
+  >
+    Custom pricing for large institutions. Includes unlimited agents, SLA guarantees, dedicated support, SSO, and compliance packages.
+  </Card>
+</CardGroup>
+
+### Upgrade or change your plan
+
+Go to **Settings → Billing → Change Plan** and select your target tier. Upgrades take effect immediately — you're billed a prorated amount for the remainder of your current billing cycle. Downgrades take effect at the start of your next billing cycle.
+
+### Payment methods
+
+Botsmith accepts major credit and debit cards (Visa, Mastercard, American Express) as well as ACH bank transfers for annual Enterprise plans. To add or update a payment method, go to **Settings → Billing → Payment Methods**.
+
+<Warning>
+  If a payment fails, Botsmith sends a notification to all Admin users and retries the charge over three business days. If the charge remains unsuccessful after three attempts, agent deployments are paused until billing is resolved. Make sure your payment method and billing contact email are always up to date.
+</Warning>
+
+### Invoices and receipts
+
+All invoices are available for download under **Settings → Billing → Invoice History**. Each invoice includes a line-item breakdown of your plan, usage overages (if any), and any add-ons. Enterprise customers can request purchase-order–based invoicing by contacting [billing@botsmith.pro](mailto:billing@botsmith.pro).
+
+---
+
+## Delete your account
+
+If you need to close your Botsmith account, go to **Settings → General → Delete Account**. You'll be asked to confirm by typing your institution name. All agents, knowledge bases, analytics data, and team member access are permanently deleted and cannot be recovered.
+
+<Warning>
+  Account deletion is irreversible. Before proceeding, export any analytics or conversation data you need to retain under **Analytics → Export Data**.
+</Warning>
+
+---
+
+## Next steps
+
+With your account set up and your team in place, you're ready to build your first AI assistant.
+
+<CardGroup cols={2}>
+  <Card
+    title="Quickstart guide"
+    icon="bolt"
+    href="/quickstart"
+  >
+    Follow the step-by-step guide to create, train, and deploy your first agent in under 30 minutes.
+  </Card>
+  <Card
+    title="Explore use cases"
+    icon="building-columns"
+    href="/use-cases/admissions"
+  >
+    See how peer institutions are using Botsmith for admissions, helpdesk, campus info, and academic support.
+  </Card>
+</CardGroup>
